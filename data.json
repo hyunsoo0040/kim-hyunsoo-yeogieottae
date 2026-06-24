@@ -1,0 +1,1462 @@
+[
+    {
+        "no":  "12",
+        "name":  "모꼬지펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/238472916_erwSMa8t_03_DJI_0671_1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=12",
+        "categories":  [
+                           "워크샵",
+                           "MD추천"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "수영장",
+                       "풋살잔디"
+                   ],
+        "call":  "010-8950-5969",
+        "address":  "경기 가평군 청평면 대성리 572-1",
+        "info":  "\u0027모꼬지\u0027란 놀이나 잔치 또는 그 밖의 일로 여러사람이 모이는 일을 뜻합니다. 대학생 엠티와 회사원 워크샵 및 각종 단체모임에 최적화된 단체펜션",
+        "homepage":  "http://mokoji.co.kr",
+        "reservation":  "http://rsvt.co.kr/rsvt_web/index.html?p_id=mokoji",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%AA%A8%EA%BC%AC%EC%A7%80%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.5,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.5km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "모꼬지펜션",
+                         "lat":  37.68700876,
+                         "lon":  127.36878348,
+                         "address":  "경기 가평군 청평면 대성리 572-52",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 124-6",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%AA%A8%EA%BC%AC%EC%A7%80%ED%8E%9C%EC%85%98,37.68700876,127.36878348/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "13",
+        "name":  "그린몽키펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_2.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=13",
+        "categories":  [
+                           "가성비",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "수영장",
+                       "바베큐장"
+                   ],
+        "call":  "010-2825-4685",
+        "address":  "경기도 가평군 청평면 대성리 402-3",
+        "info":  "만남을 소중히 하겠습니다.... 인원을 영원히 간직하겠습니다.... 대성리에 위치한 저희 \"그린몽키 캠프\"는 온화하고 부드러운 산을 등지고 사계절 마르지 않는 구운천을 품은 전형적인 배산임수의 자연과 아침부터 저녁까지 양지바른 축복받은 옥토에 위치하고 있습니다. 편리한 교통여건, 천혜의 자연, 인근의 연계되는 여러가지 레포츠활동은 모든 이들의 심신의 활력에 더하기에 부족함이 없습니다. 오랜 서울생활을 정리하고 이곳 옥토에 자리를 잡은지 어언 1년.... 모임과 행사를 계획하시는 분들을 대신해 사전답사하시는 마음으로 편안한 휴식이 필요하신 분들의 성실한 조언자가 되어 어떠한 행사나 프로그램, 기타 문제라도 같이 고민하고 해결하도록 하겠습니다. 여러분의 좋은 이웃, 삶의 구비를 돌아가는 반려자가 되고자 하는 마음 변치않겠습니다. 감사합니다. 만남을 수중히....인연을 영원히....",
+        "homepage":  "http://greenmonkey.kr/",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EA%B7%B8%EB%A6%B0%EB%AA%BD%ED%82%A4%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.2,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.2km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "대성리 그린몽키 펜션",
+                         "lat":  37.68502525,
+                         "lon":  127.3715172,
+                         "address":  "경기 가평군 청평면 대성리 402-3",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 84",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EA%B7%B8%EB%A6%B0%EB%AA%BD%ED%82%A4%ED%8E%9C%EC%85%98,37.68502525,127.3715172/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "14",
+        "name":  "솔거펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_4.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=14",
+        "categories":  [
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "가족",
+                       "수영장",
+                       "세미나실"
+                   ],
+        "call":  "010-8920-4794",
+        "address":  "경기도 가평군 청평면 대성리 413-3",
+        "info":  "솔거를 방문해 주셔서 감사합니다. 여기 눈앞엔 꽤나 높다란 산이 보이고, 아래로는 구운천이 흐르고 있습니다. 그 사이 안개라도 끼는 날에는 모두가 신선이 된듯한 느낌이 든답니다. 이곳은 제 할아버지의 할라버지 그러니까 한 7대쯤 거슬러 올라가면, 저희 조상님께서 터 잡으신 곳이랍니다. 그런데 바람과 구름따라 다니길 좋아하시는 제가 방랑기 따라 세상을 기웃거리다가 어찌 어찌하여 다시 고향인 이곳에 잠시나마 몸과 마음을 쉴 수 있습니다. 그러다 보니 여행자의 마음, 휴식, 자연, 공간, 운치, 추억.... 이곳에 그 마음을 담아 어떤 공간을 만들어 가고 있습니다만 제 마음에 \u0027이제榮? 그날을 기대하면서요. 솔거는 객실마다 야외 바베큐장과 전용으로 이용할 수 있는 공간을 마련해 놓았고 이곳을 찾는 분들에게 편안하고 추억이 있는 곳이 되기를 바랍니다.",
+        "homepage":  "http://www.solger.or.kr",
+        "reservation":  "http://rsvt.co.kr/rsvt_web/index.html?p_id=solger",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%86%94%EA%B1%B0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.4,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.4km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "솔거펜션",
+                         "lat":  37.68595836,
+                         "lon":  127.37017727,
+                         "address":  "경기 가평군 청평면 대성리 413-3",
+                         "roadAddress":  "경기 가평군 청평면 남이터길 7",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%86%94%EA%B1%B0%ED%8E%9C%EC%85%98,37.68595836,127.37017727/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "15",
+        "name":  "하늘정원펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/02GPN_6761_1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=15",
+        "categories":  [
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "수영장",
+                       "잔디구장"
+                   ],
+        "call":  "010-9128-2362",
+        "address":  "경기도 가평군 청평면 남이터길 23(대성리 420-2)",
+        "info":  "안녕하세요. 하늘을 정원삼아 쉴 수 있는곳. 하늘정원 입니다. 이름만큼이나 맑고 깨끗한 하늘을 볼 수 있는 곳입니다. 편안한 잠자리 그리고 넓은 운동시설과 레크레이션장이 있어 MT 및 기업연수와 가족휴양지로 적합합니다. 저희 집은 유럽풍스타일의 이국적인 외부구조와 전망좋은 테라스, 흰색 건물에 넓은 마당을 가진것이 특징입니다. 청정 가평!! 대성리에 위치하여 있는 저희 펜션은 학생들의 MT장소로 사랑을 받고 있는 곳이기도 합니다. 저희 펜션에 오셔서 좋은 추억들을 만들어 가시길 바랍니다.",
+        "homepage":  "http://www.sminbak.net ",
+        "reservation":  "http://rsvt.co.kr/new_reservation/index.html?p_id=skygarden",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%95%98%EB%8A%98%EC%A0%95%EC%9B%90%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.5,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.5km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "하늘정원펜션",
+                         "lat":  37.68712114,
+                         "lon":  127.37029869,
+                         "address":  "경기 가평군 청평면 대성리 420-2",
+                         "roadAddress":  "경기 가평군 청평면 남이터길 23",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%ED%95%98%EB%8A%98%EC%A0%95%EC%9B%90%ED%8E%9C%EC%85%98,37.68712114,127.37029869/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "16",
+        "name":  "꿈에그린펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_6.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=16",
+        "categories":  [
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "가족펜션",
+                       "독채펜션",
+                       "개별바베큐장",
+                       "수영장",
+                       "잔디구장"
+                   ],
+        "call":  "010-9095-2883",
+        "address":  "주소 : 경기도 청평면 대성리 428-3번지로(남이터길 31)",
+        "info":  "안녕하세요. 꿈에그린펜션을 찾아주셔서 감사합니다. 경기도 가평군 대성리에 위치한 세미나 시설을 갖춘 워크샵전문으로 잔디축구장은 물론 가족모임등 단체행사에 적합한 펜션입니다. 꿈에그린은 아름답고 수려한 한국의 명산과 계곡 및 강이 있는 천혜의 자연테마와 최고의 시설을 갖춘 최고의 펜션이며, 내집처럼 편안한 분위기와 아름다운 자연이 살아있는 곳에서 휴식을 즐길 수 있습니다. 여름에는 도보로 3분이면 갈 수 있는 시원한 계곡에서의 물놀이로여름동안에 느낄 수 있는 낭만을 즐기 수 있는 곳이라서 더욱 좋은 곳 입니다. 사랑하는 연인과 가족과 직장동료들과 함께 멋진 추억여행을 위해 떠나고 싶은 분들을 위해 꿈에그린은 항상 정성과 정열을 가지고 최선을 다해 준비하고 있습니다. 꿈에그린은 넓고 넉넉한 장소에서 최소한의 불편함이 없도록 최선을 다하여 즐거운 모임과 행사를 하실 수 있는 휴식처가 되도록 최선을 다하겠습니다.",
+        "homepage":  "http://rev.yapen.co.kr/external?ypIdx=54091",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EA%BF%88%EC%97%90%EA%B7%B8%EB%A6%B0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.6,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.6km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "꿈에그린펜션",
+                         "lat":  37.68824342,
+                         "lon":  127.37040404,
+                         "address":  "경기 가평군 청평면 대성리 424-1",
+                         "roadAddress":  "경기 가평군 청평면 남이터길 29",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EA%BF%88%EC%97%90%EA%B7%B8%EB%A6%B0%ED%8E%9C%EC%85%98,37.68824342,127.37040404/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "17",
+        "name":  "메이드유펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_5.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=17",
+        "categories":  [
+                           "워크샵",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "수영장",
+                       "계곡"
+                   ],
+        "call":  "010-4100-4108",
+        "address":  "경기 남양주시 수동면 모꼬지로 198-46",
+        "info":  "안녕하십니까, 저희 대성리 메이드유펜션을 방문해 주셔서 감사합니다. 저희 펜션은 넓고 깨끗한 방과 함께 가족과 같은 분위기로 대성리 최고의 MT마을을 만들어 가고자 합니다. 일상생활속의 답답함과 지루함으로 부터 벗어나 편안한 여행을 즐겨보십시오 저희 메이드유펜션에서 보내는 시간만큼은 모든것을 잊어버리고 편안하게 쉬었다 가실 수 있습니다. 시골스런 느낌의 풍성한 인심과 넉넉한 마음으로 편히 쉬다 가실 수 있는 저희 펜션으로 오십시오. 축구장, 족구장 등을 보유하고 있어 MT의 즐거움을 느끼실 수 있습니다. 넉넉한 인심, 편안한 여행, 산과 계곡으로 둘러 쌓인 펜션에서 즐겁고 아름다운 추억 많이 만들어 가세요!",
+        "homepage":  "http://madeyou.net",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=hione",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%A9%94%EC%9D%B4%EB%93%9C%EC%9C%A0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "실시간예약 요금 반영",
+        "rooms":  [
+                      {
+                          "room":  "101호",
+                          "price":  500000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "201호",
+                          "price":  350000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "202호",
+                          "price":  200000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "301호",
+                          "price":  180000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "302호",
+                          "price":  200000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "303호",
+                          "price":  200000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "305호",
+                          "price":  350000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      }
+                  ],
+        "stationDistanceKm":  4.1,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 4.1km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "메이드유",
+                         "lat":  37.69212603,
+                         "lon":  127.37087347,
+                         "address":  "경기 남양주시 수동면 송천리 2-17",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 198-46",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%A9%94%EC%9D%B4%EB%93%9C%EC%9C%A0%ED%8E%9C%EC%85%98,37.69212603,127.37087347/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "18",
+        "name":  "펜션캠프원",
+        "image":  "http://www.campmaeul.com/data/pension_out/_8.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=18",
+        "categories":  [
+                           "가성비",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "잔디구장",
+                       "수영장",
+                       "계곡"
+                   ],
+        "call":  "010-9000-8908",
+        "address":  "경기도 남양주시 수동면 송천리 5-24(모꼬지로 204)",
+        "info":  "젊음의 고향, 낭만의 향기, MT펜션 펜션캠프원에 오신 것을 환영합니다.",
+        "homepage":  "http://healingcp.co.kr",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%8E%9C%EC%85%98%EC%BA%A0%ED%94%84%EC%9B%90%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  3.9,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 3.9km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "힐링캠프펜션",
+                         "lat":  37.69271643,
+                         "lon":  127.36877886,
+                         "address":  "경기 남양주시 수동면 송천리 5-24",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 204",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%ED%8E%9C%EC%85%98%EC%BA%A0%ED%94%84%EC%9B%90,37.69271643,127.36877886/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "19",
+        "name":  "초록나무펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_9.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=19",
+        "categories":  [
+                           "MD추천",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "가족",
+                       "계곡"
+                   ],
+        "call":  "031-585-7529 / 010-3192-7529",
+        "address":  "경기도 가평군 청평면 모꼬지로 153(대성리 570-1)",
+        "info":  "푸르른 산과 맑은 계곡이 가까이 있는 초록나무펜션입니다. 서울을 비롯한도심에서 가까워 교통은 편리하면서도 자연과 벗삼는 여유로운 휴식을 즐기기에 정말 좋은 곳이랍니다. 소중한 사람들과 신나고 재미있는 시간을 보내세요. 즐거운 추억을 선물해 드리겠습니다.",
+        "homepage":  "http://greentreeshouse.com",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%B4%88%EB%A1%9D%EB%82%98%EB%AC%B4%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.9,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.9km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "초록나무펜션",
+                         "lat":  37.68976981,
+                         "lon":  127.36747745,
+                         "address":  "경기 가평군 청평면 대성리 570-1",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 153",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%B4%88%EB%A1%9D%EB%82%98%EB%AC%B4%ED%8E%9C%EC%85%98,37.68976981,127.36747745/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "20",
+        "name":  "늘푸른캠프",
+        "image":  "http://www.campmaeul.com/data/pension_out/6_r.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=20",
+        "categories":  [
+                           "가성비",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "잔디구장",
+                       "계곡"
+                   ],
+        "call":  "031-584-6865",
+        "address":  "경기도 가평군 청평면 대성리 570-2",
+        "info":  "안녕하세요. 여러분과 늘 함께하는 늘푸른캠프 입니다. 전국 어느 캠프장 보다 앞선 입지조건과 조금더 저렴한가격 그리고, 최상의 서비스로 여러분을 모시겠습니다. 맑은물과 수려한 자연환경속에 자리잡은 펜션형 캠프장으로 전문적인 MT 및 직장인들의 쉼터, 교회 단체 수련장 등으로 이용 가능합니다. 늘푸른 캠프에서는 야외 바베큐 및 야외 캠프화이어를 하실 수 있으며, 야외 바베큐장 및 시설은 무료 사용 가능합니다. 고기 및 장작등 기타 필요하신 물품을 늘푸른 캠프에서 직영하는 마트에서 구입하실 수 있으니 별도로 준비하지 않으셔도 됩니다. 고기 및 장작, 기타 필요하신 물품을 말씀해 주시면 준비해 드립니다.(단, 유료입니다)",
+        "homepage":  "http://www.alwaysgreen.co.kr ",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%8A%98%ED%91%B8%EB%A5%B8%EC%BA%A0%ED%94%84%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.9,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.9km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "늘푸른캠프",
+                         "lat":  37.68947509,
+                         "lon":  127.36722203,
+                         "address":  "경기 가평군 청평면 대성리 570-2",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 145",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%8A%98%ED%91%B8%EB%A5%B8%EC%BA%A0%ED%94%84,37.68947509,127.36722203/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "22",
+        "name":  "라스블랑카스",
+        "image":  "http://www.campmaeul.com/data/pension_out/1_1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=22",
+        "categories":  [
+                           "부대시설",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "스페인테마마을",
+                       "커플",
+                       "가족",
+                       "워크샵",
+                       "애견동반"
+                   ],
+        "call":  "010-9022-2889",
+        "address":  "경기도 가평군 청평면 남이터길 54-12",
+        "info":  "안녕하세요, 스페인 남부를 닮은 하얀마을 라스블랑카스에 오신 여러분을 환영합니다. 라스블랑카스는 넓은 대단지에 하얀마을을 구성하여 여러분들이 쉬어가실 수 있도록 리조트식의 휴식처입니다. 맑은공기를 가득 품고 눈이부신 예쁜 라스블랑카스에서 잊지못할 추억을 만들어가세요. 감사합니다. -라스블랑카스 임직원 일동",
+        "homepage":  "http://naver.me/GXApoves",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%9D%BC%EC%8A%A4%EB%B8%94%EB%9E%91%EC%B9%B4%EC%8A%A4%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.9,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.9km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "스페인마을 라스블랑카스 펜션",
+                         "lat":  37.68944411,
+                         "lon":  127.37164695,
+                         "address":  "경기 가평군 청평면 대성리 428-23",
+                         "roadAddress":  "경기 가평군 청평면 남이터길 54-12",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%9D%BC%EC%8A%A4%EB%B8%94%EB%9E%91%EC%B9%B4%EC%8A%A4,37.68944411,127.37164695/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "23",
+        "name":  "산그린펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_12.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=23",
+        "categories":  [
+                           "가성비",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "수영장",
+                       "바베큐장"
+                   ],
+        "call":  "010-5368-9478",
+        "address":  "경기도 남양주시 수동면 모꼬지로 218",
+        "info":  "안녕하세요. 높은산과 넓은 운동장, 맑은물이 있는 통아저씨네 산그린 펜션지기 입니다. 학생MT, 직장인 야유회와 휴양지로 사랑받고 있는 곳으로 숙박시설은 펜션, 행사시설은 캠프, 인심은 민박으로 여러분을 맞이하도록 항상 노력하는 산그린이 되겠습니다. 서바이벌 및 수상레져는 문의부탁드립니다.",
+        "homepage":  "http://sangreen.co.kr",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%82%B0%EA%B7%B8%EB%A6%B0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  3.7,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 3.7km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "통아저씨산그린펜션",
+                         "lat":  37.69293687,
+                         "lon":  127.36685247,
+                         "address":  "경기 남양주시 수동면 송천리 5-1",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 218",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%82%B0%EA%B7%B8%EB%A6%B0%ED%8E%9C%EC%85%98,37.69293687,127.36685247/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "27",
+        "name":  "산과들에캠프",
+        "image":  "http://www.campmaeul.com/data/pension_out/산과들에.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=27",
+        "categories":  [
+                           "가성비",
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "바베큐장",
+                       "계곡",
+                       "캠프파이어",
+                       "실내족구장",
+                       "대학생엠티환영",
+                       "대학생특별활인"
+                   ],
+        "call":  "010-4026-2473",
+        "address":  "경기도 가평군 청평면 모꼬지로 19",
+        "info":  "위치한 아름다운 콘도형 캠프로 MT 및 워크샵, 단체모임, 수련회 등 으로 적합한 곳입니다. 캠프장 앞으로는 탁 트인 계곡과 뒤로는 넓은 운동장 및 족구장, 바베큐장이 있으며, 편히 쉴 수 있는 깨끗한 객실 등 다양한 시설을 고루 갖추고 있어 다양한 볼거리, 즐길거리를 함께 할 수 있는 장소입니다. 넓은 계곡에서는 시원한 물놀이와 수영을 즐길 수 있으며 가을에는 아름답게 물든 알록 달록 단풍과 겨울에는 멋있는 설경을 구경할 수 있습니다. 대성리 마을 초입에 있어 접근성이 매우 좋고, 대성리역과 버스 정류장을 쉽게 이용할 수 있어 교통편 또한 편리합니다. 여러분과의 만남을 위해 항상 준비된 자세로 최선을 다하도록 노력하겠습니다.",
+        "homepage":  "http://sanduelpension.com/contents/main.html",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=sandeul",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%82%B0%EA%B3%BC%EB%93%A4%EC%97%90%EC%BA%A0%ED%94%84%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "실시간예약 요금 반영",
+        "rooms":  [
+                      {
+                          "room":  "다래",
+                          "price":  160000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "머루",
+                          "price":  400000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "반디",
+                          "price":  400000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "잔디",
+                          "price":  350000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "초롱",
+                          "price":  160000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      }
+                  ],
+        "stationDistanceKm":  0.6,
+        "stationDistanceBand":  "1km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 0.6km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "토마토레저파크",
+                         "lat":  37.68044828,
+                         "lon":  127.37522286,
+                         "address":  "경기 가평군 청평면 대성리 586-4",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 19",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%82%B0%EA%B3%BC%EB%93%A4%EC%97%90%EC%BA%A0%ED%94%84,37.68044828,127.37522286/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "31",
+        "name":  "황소캠프",
+        "image":  "http://www.campmaeul.com/data/pension_out/_6.JPG",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=31",
+        "categories":  [
+                           "워크샵",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "키워드입력(최대4개)"
+                   ],
+        "call":  "031-584-6544 / 1-2-3",
+        "address":  "경기도 가평군 와서면 대성3리 415",
+        "info":  "대성리 황소캠프를 찾아주셔서 감사합니다. 대성리 어느 캠프장보다 최고의 경관을 자랑하는 저희 황소캠프는 대학생MT, 직장인 야유회, 교회단체 수련회등 각종 모임을 하실 수 있는 장소가 준비되어 있습니다. 언제든지 오시면 편안히 쉴 수 있는 공간을 만들기 위해 항상 노력하고 있습니다. 시설을 잘 갖추어 놓았고, 맑은 공기를 마시며 쉴 수 있는 넓은 방가로와 평상이 마련되어 있습니다. 대성리 황소캠프의 최고의 경관과 풍성한 인심과 더불어 여러분의 소중한 추억을 만들어 보세요. 언제나 편안함으로 준비하여 편하게 쉴 수 있도록 하겠습니다.",
+        "homepage":  "http://www.hwangsocamp.kr",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%99%A9%EC%86%8C%EC%BA%A0%ED%94%84%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  null,
+        "stationDistanceBand":  "거리 확인 필요",
+        "stationDistanceLabel":  "카카오맵 거리 확인 필요",
+        "stationDistanceMethod":  "카카오맵 장소 검색 실패",
+        "station":  {
+                        "lng":  127.37959,
+                        "name":  "대성리역",
+                        "source":  "OpenStreetMap/Mapcarta",
+                        "lat":  37.68385
+                    }
+    },
+    {
+        "no":  "34",
+        "name":  "별이보이는집",
+        "image":  "http://www.campmaeul.com/data/pension_out/별이보이는집(1).jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=34",
+        "categories":  [
+                           "MD추천",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "가족",
+                       "수영장",
+                       "바베큐장"
+                   ],
+        "call":  "031-584-1820 / 010-4729-8610",
+        "address":  "경기도 가평군 청평면 대성리 361-48",
+        "info":  "밤이면 밤하늘의 별과 달을 감상하실수 있고 여름에는 시원한 계곡이 가까이 있어 더욱좋고 가을에는 한눈에 바라보이는 단풍이 아주 절경입니다. 고풍스럽고 멋스런 펜션건물과 정원의 시원한 정자는 저희펜션의 자랑거리입니다. 또 객실을 넓게 사용하실 수 있어서 마치 전원속의 내 집처럼 느끼실 수 있습니다. 항상 밝은 웃음으로 가족처럼 모시는 별이보이는 집이 되도록 노력하겠습니다.",
+        "homepage":  "http://uspension.net",
+        "reservation":  "http://rsvt.co.kr/rsvt_web/index.html?p_id=uspension",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%B3%84%EC%9D%B4%EB%B3%B4%EC%9D%B4%EB%8A%94%EC%A7%91%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  2.8,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 2.8km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "별이보이는집",
+                         "lat":  37.69878185,
+                         "lon":  127.37926463,
+                         "address":  "경기 가평군 청평면 대성리 361-48",
+                         "roadAddress":  "경기 가평군 청평면 안대성길 66-87",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%B3%84%EC%9D%B4%EB%B3%B4%EC%9D%B4%EB%8A%94%EC%A7%91,37.69878185,127.37926463/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "38",
+        "name":  "건아들펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/건아들1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=38",
+        "categories":  [
+                           "가성비",
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "가족",
+                       "계곡앞펜션",
+                       "실내족구장",
+                       "대학생 엠티환영",
+                       "대학생 특별활인"
+                   ],
+        "call":  "010-8981-2483 / 010-4026-2473",
+        "address":  "경기도 가평군 청평면 대성리 586-10",
+        "info":  "대성리 캠프마을에 위치한 건아들 펜션을 찾아주셔서 감사합니다. 건아들펜션은 전철이 새로 생겨 수도권에서 아주 가깝고, 펜션 앞으로는 물놀이를 즐길 수 있는 구운천이 흐르고, 북한강의 아름다운 풍경과 은두산 등산로가 있는 자연과 함께 할 수 있는 곳입니다. 음악과 함께할 세월만큼 새로운 만남과 그동안 알고 지내던 많은 사람들과 함께 같이 모여 음악 이야기를 하고 싶어 이렇게 건아들 펜션을 만들게 되었습니다. 건아들 펜션에서 음악여행도 해보시고 소중한 추억 많이 만들어보세요. ※ 대학생 특별할인 / 계곡 테라스에서 숯불바비큐 가능합니다.",
+        "homepage":  "http://www.guna21.net/",
+        "reservation":  "http://rsvt.co.kr/new_reservation/index.html?p_id=guna",
+        "naver":  "https://search.naver.com/search.naver?query=%EA%B1%B4%EC%95%84%EB%93%A4%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  0.6,
+        "stationDistanceBand":  "1km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 0.6km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "건아들펜션",
+                         "lat":  37.68094266,
+                         "lon":  127.3753047,
+                         "address":  "경기 가평군 청평면 대성리 586-11",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 21",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EA%B1%B4%EC%95%84%EB%93%A4%ED%8E%9C%EC%85%98,37.68094266,127.3753047/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "39",
+        "name":  "별그리고펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/m1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=39",
+        "categories":  [
+                           "MD추천",
+                           "가족Hot"
+                       ],
+        "points":  [
+                       "단체",
+                       "가족엠티",
+                       "수영장",
+                       "잔디구장"
+                   ],
+        "call":  "010-5730-8522",
+        "address":  "경기도 가평군 청평면 모꼬지로 124-10",
+        "info":  "저희 별그리고펜션은 산과 계곡 밤하늘의 별을 감상할 수 있는 청평면 대성리에 위치한 단체(가족,동아리모임) 엠티펜션입니다. 항상 밝은 웃음으로 가족처럼 지내는 별그리고펜션이 되도록 노력하겠습니다. 감사합니다.",
+        "homepage":  "http://starand.co.kr",
+        "reservation":  "http://rsvt.co.kr/new_reservation/index.html?p_id=starand",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%B3%84%EA%B7%B8%EB%A6%AC%EA%B3%A0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.7,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.7km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "별그리고펜션",
+                         "lat":  37.68724623,
+                         "lon":  127.3689071,
+                         "address":  "경기 가평군 청평면 대성리 572-28",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 124-10",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%B3%84%EA%B7%B8%EB%A6%AC%EA%B3%A0%ED%8E%9C%EC%85%98,37.68724623,127.3689071/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "41",
+        "name":  "A펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/1.png",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=41",
+        "categories":  [
+                           "워크샵",
+                           "MD추천"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "수영장",
+                       "잔디구장"
+                   ],
+        "call":  "010-6295-7269",
+        "address":  "경기도 남양주시 수동면 모꼬지로 178",
+        "info":  "A펜션은 MT, 워크샵, 수련회, 가족모임 등을 즐기실수 있는 단체모임 최적화 펜션입니다. 잠실에서 차량으로 25분거리인 대성리(송천리)에 위치하여 언제나 편안하게 방문하실 수 있습니다. A펜션에서 즐거운 추억을 만드세요.",
+        "homepage":  "http://apension.net",
+        "reservation":  "http://rsvt.co.kr/new_reservation/index.html?p_id=apension",
+        "naver":  "https://search.naver.com/search.naver?query=A%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  2.2,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 2.2km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "A펜션",
+                         "lat":  37.6915244,
+                         "lon":  127.36965732,
+                         "address":  "경기 남양주시 수동면 송천리 1-3 1동 1-2층",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 178",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/A%ED%8E%9C%EC%85%98,37.6915244,127.36965732/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "44",
+        "name":  "디투펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/_7.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=44",
+        "categories":  [
+                           "워크샵",
+                           "MD추천"
+                       ],
+        "points":  [
+                       "단체",
+                       "엠티",
+                       "가족",
+                       "계곡",
+                       "수상레저"
+                   ],
+        "call":  "010-5309-4367",
+        "address":  "경기 남양주시 수동면 모꼬지로 214",
+        "info":  "",
+        "homepage":  "http://dtwo.kr",
+        "reservation":  "http://rsvt.co.kr/rsvt_web/index.html?p_id=dtwo",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%94%94%ED%88%AC%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  3.7,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 3.7km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "DTWO펜션",
+                         "lat":  37.69289151,
+                         "lon":  127.36724341,
+                         "address":  "경기 남양주시 수동면 송천리 5-21",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 214",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%94%94%ED%88%AC%ED%8E%9C%EC%85%98,37.69289151,127.36724341/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "47",
+        "name":  "모모268",
+        "image":  "http://www.campmaeul.com/data/pension_out/zz.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=47",
+        "categories":  [
+                           "워크샵",
+                           "MD추천"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "수영장",
+                       "잔디구장",
+                       "계곡"
+                   ],
+        "call":  "010-7924-9646",
+        "address":  "경기 남양주시 수동면 모꼬지로 268",
+        "info":  "\u0027momo268\u0027에 오신 것을 환영합니다. MT 및 워크샵, 단체 등 다양한 놀거리가 있는 momo268로 어서오세요~",
+        "homepage":  "http://momo268.com",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=momo268",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%AA%A8268%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "실시간예약 요금 반영",
+        "rooms":  [
+                      {
+                          "room":  "데이",
+                          "price":  300000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "디디",
+                          "price":  700000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "마린",
+                          "price":  140000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "보보",
+                          "price":  500000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "셀린",
+                          "price":  200000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "오호",
+                          "price":  200000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      }
+                  ],
+        "stationDistanceKm":  4.9,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 4.9km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "모모268펜션",
+                         "lat":  37.6933953,
+                         "lon":  127.36106998,
+                         "address":  "경기 남양주시 수동면 송천리 11-51 1,2층",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 268",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%AA%A8%EB%AA%A8268,37.6933953,127.36106998/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "49",
+        "name":  "엠지(MZ)펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/1_1764054177877.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=49",
+        "categories":  [
+                           "워크샵",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "회사워크샵",
+                       "당일단체모임",
+                       "풋살장",
+                       "실내운동장"
+                   ],
+        "call":  "010-9967-5626",
+        "address":  "경기도 가평군 청평면 모꼬지로 124-25",
+        "info":  "멋진 자연 풍경 속에서 대학생, 회사원, 동호회 등의 단체 모임을 즐길수 있도록 넓고 쾌적한 독채 바베큐장, 대형 실내운동장, 풋살장 등의 시설을 갖추고 있습니다.",
+        "homepage":  "http://mzpension.letsnowgo.com/main",
+        "reservation":  "http://mzpension.letsnowgo.com/v2/reservation",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%97%A0%EC%A7%80(MZ)%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.7,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.7km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "MZ펜션",
+                         "lat":  37.68774361,
+                         "lon":  127.36918052,
+                         "address":  "경기 가평군 청평면 대성리 572-42",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 124-25",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%97%A0%EC%A7%80%28MZ%29%ED%8E%9C%EC%85%98,37.68774361,127.36918052/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "50",
+        "name":  "헤븐밸리",
+        "image":  "http://www.campmaeul.com/data/pension_out/_16.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=50",
+        "categories":  [
+                           "부대시설",
+                           "가족Hot"
+                       ],
+        "points":  [
+                       "단체MT",
+                       "워크샵",
+                       "수영장",
+                       "계곡",
+                       "풋살운동장",
+                       "모임"
+                   ],
+        "call":  "010-7216-7919 / 010-7919-2121",
+        "address":  "경기도 남양주시 수동면 모꼬지로311번길 51",
+        "info":  "안녕하세요. 헤븐밸리펜션에 오신 것을 환영합니다. 저희 펜션은 아름다운 남양주에 위치해있으며, 넓은 정원과 주변 풍경을 보며 조용히 힐링하기 좋은 곳입니다. 아름다운 자연 속 헤븐밸리펜션에서 즐거운 추억을 만들어가시길 바랍니다.",
+        "homepage":  "http://heavenvalley.net",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=heavenv",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%97%A4%EB%B8%90%EB%B0%B8%EB%A6%AC%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "실시간예약 요금 반영",
+        "rooms":  [
+                      {
+                          "room":  "드림",
+                          "price":  280000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "스테이",
+                          "price":  180000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "헤븐",
+                          "price":  380000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "힐링",
+                          "price":  320000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      }
+                  ],
+        "stationDistanceKm":  5.0,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 5.0km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "헤븐밸리펜션",
+                         "lat":  37.6906703,
+                         "lon":  127.35198312,
+                         "address":  "경기 남양주시 수동면 송천리 24-34",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로311번길 51",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%ED%97%A4%EB%B8%90%EB%B0%B8%EB%A6%AC,37.6906703,127.35198312/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "51",
+        "name":  "오래뜰펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/03DJI_0330_1_1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=51",
+        "categories":  [
+                           "가성비",
+                           "테마\u0026커플"
+                       ],
+        "points":  [
+                       "남양주펜션",
+                       "가평펜션",
+                       "가족",
+                       "단체",
+                       "대성리계곡",
+                       "바베큐"
+                   ],
+        "call":  "010-7254-8880",
+        "address":  "경기도 남양주시 수동면 모꼬지로 198-82",
+        "info":  "대성리 계곡 바로 앞에 위치한 경치 좋은 펜션 펜션 바로 앞에는 맑고 깨끗한 계곡이 있어 여름철 물놀이를 즐길 수 있으며, 바베큐 시설도 마련되어 있어 맛있는 바베큐를 즐길 수 있습니다.",
+        "homepage":  "http://oraeddeul.com/contents/main.html",
+        "reservation":  "http://rsvt.co.kr/rsvt_web/index.html?p_id=oraett",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%98%A4%EB%9E%98%EB%9C%B0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  2.3,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 2.3km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "오래뜰펜션",
+                         "lat":  37.69102058,
+                         "lon":  127.3708623,
+                         "address":  "경기 남양주시 수동면 송천리 3-16",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 198-82",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%98%A4%EB%9E%98%EB%9C%B0%ED%8E%9C%EC%85%98,37.69102058,127.3708623/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "52",
+        "name":  "화수목펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/237580714_dC7uWzq8_05.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=52",
+        "categories":  [
+                           "워크샵",
+                           "가족Hot"
+                       ],
+        "points":  [
+                       "단체엠티",
+                       "가족",
+                       "워크샵",
+                       "계곡앞펜션"
+                   ],
+        "call":  "010-3663-4829 / 031-585-5010",
+        "address":  "경기도 가평군 청평면 대성리 366-2번지(안대성길 21)",
+        "info":  "대성리캠프마을에 위치한 화수목펜션은 어떤곳과도 비교 못하는 가족적인 따뜻함이 있습니다. 또한 화수목이라는 이름에서 풍기듯 자연을 기본으로하여 설계된 펜션입니다. 항상 가족적적인 따스함으로 손님 여러분을 모시고 있으면 언제든지 저희 펜션을 찾아주시는 고객님께 정성을 다하고 있습니다. 서울에서 부담되지 않는(약 30~40분 소요) 대성리에 위치하고 있으며 자연의 순수함과 거친느낌이 그대로 살아있는 곳입니다. 특히 맑은 계곡물이 펜션 바로옆에 흐르고 있어 숲속의 적막함을 달래줍니다.",
+        "homepage":  "http://fwtpension.com",
+        "reservation":  "http://rsvt.co.kr/new_reservation/index.html?p_id=fwtps",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%99%94%EC%88%98%EB%AA%A9%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  2.1,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 2.1km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "화수목펜션",
+                         "lat":  37.69615528,
+                         "lon":  127.38017648,
+                         "address":  "경기 가평군 청평면 대성리 366-3",
+                         "roadAddress":  "경기 가평군 청평면 안대성길 21",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%ED%99%94%EC%88%98%EB%AA%A9%ED%8E%9C%EC%85%98,37.69615528,127.38017648/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "53",
+        "name":  "대성리펜션마루",
+        "image":  "http://www.campmaeul.com/data/pension_out/_17.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=53",
+        "categories":  [
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "노래방",
+                       "개별바베큐장"
+                   ],
+        "call":  "010-5344-3762",
+        "address":  "경기 남양주시 수동면 모꼬지로 166-1",
+        "info":  "안녕하세요. 펜션 마루입니다. 대성리 펜션마루는 푸른 산과 넓은 개울가에 위치해 있어서 공기 좋고 아름다운 풍경 속에서 여유를 즐길 수 있습니다. 대학생 MT 장소로 최적화된 편의 시설로 넓은 인조잔디에서 휴식과 특별한 추억을 만들어 갈 수 있습니다. 대성리의 아름다운 자연 속에 MT, 워크숍, 가족, 단체 모임 등 펜션마루와 함께 하세요^^",
+        "homepage":  "http://marucamp.com",
+        "reservation":  "http://rsvt.co.kr:1447/rsvt_web_jw/index.html?p_id=psmaru\u0026r_id=\u0026year=\u0026month=\u0026useStartDate=\u0026adt=\u0026lang=",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%8C%80%EC%84%B1%EB%A6%AC%ED%8E%9C%EC%85%98%EB%A7%88%EB%A3%A8%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  2.1,
+        "stationDistanceBand":  "2km 이상",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 2.1km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "대성리펜션마루",
+                         "lat":  37.69067286,
+                         "lon":  127.36911908,
+                         "address":  "경기 남양주시 수동면 송천리 3-5",
+                         "roadAddress":  "경기 남양주시 수동면 모꼬지로 166-1",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%8C%80%EC%84%B1%EB%A6%AC%ED%8E%9C%EC%85%98%EB%A7%88%EB%A3%A8,37.69067286,127.36911908/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "54",
+        "name":  "펜션대성랜드",
+        "image":  "http://www.campmaeul.com/data/pension_out/메인1번교체.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=54",
+        "categories":  [
+                           "가성비",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "바베큐장",
+                       "계곡"
+                   ],
+        "call":  "031-584-8380 / 010-2489-5077",
+        "address":  "경기도 가평군 청평면 모꼬지로 76",
+        "info":  "안녕하세요. 대성리 캠프마을에 위치한 펜션대성랜드입니다. 저희 펜션대성랜드는 대학생 엠티 및 회사원 워크샵에 제격이며, 앞쪽으로는 계곡과 운동시설을 갖추고 있고, 주변에 청평 호반 수상레저를 즐길 수 있는 곳이 있어 시원하게 수상레저도 즐길 수 있습니다. 객실은 엠티나 워크샵에 알맞은 좋은 대형룸으로 되어있습니다. 저희 펜션대성랜드에서 각종모임이나 단체행사를 준비해보세요. 예약은 전화문의 주세요",
+        "homepage":  "http://daesungland.net/mobile/index.html",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%ED%8E%9C%EC%85%98%EB%8C%80%EC%84%B1%EB%9E%9C%EB%93%9C%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.2,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.2km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "대성랜드펜션",
+                         "lat":  37.68490782,
+                         "lon":  127.37218322,
+                         "address":  "경기 가평군 청평면 대성리 576",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 76",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%ED%8E%9C%EC%85%98%EB%8C%80%EC%84%B1%EB%9E%9C%EB%93%9C,37.68490782,127.37218322/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "55",
+        "name":  "다온다펜션",
+        "image":  "http://www.campmaeul.com/data/pension_out/89fb0fed5f8e47629e0df82584f03f3e.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=55",
+        "categories":  [
+                           "부대시설",
+                           "MD추천"
+                       ],
+        "points":  [
+                       "신축",
+                       "MT",
+                       "워크샵",
+                       "단체모임",
+                       "힐링"
+                   ],
+        "call":  "010-4092-5233",
+        "address":  "경기도 가평군 청평면 모꼬지로 124-14",
+        "info":  "- 가평의 맑은 공기와 푸르름이 가득한 힐링 스팟으로 서울, 경기에서 이동하기 좋은 접근성 - 단체 MT, 워크샵, 단체 모임, 가족행사에 필요한 모든 물품을 준비해 놓아 몸만 오시면 되는 편안한 모임장소 - 여름엔 시원하게, 겨울엔 따뜻하게 객실마다 단독으로 즐길 수 있는 냉난방시설 완비된 숙소와 구분된 넓은 실내 바베큐장 - 대형TV(75인치/65인치), 노래방기기, 충분한 이불, 밥솥, 커피포트 등 최신 장비 비치 - 대중교통으로 오시는 분들도 불편하지 않도록 무료로 제공되는 픽업서비스(대성리역-펜션) 가족, 친구, 연인에게 추억이 되는 야외 바베큐 파티, 기업 회식이나 행사, 방송, 대관 등으로 폭넓게 사랑받는 다온다 펜션! 오시는 모든 분에게 소중한 추억을 남기실 수 있도록 항상 고민하는 다온다 펜션가 되겠습니다. 새롭게 선보이는 깨끗하고 편안한 펜션에서 즐거움과 힐링을 동시에 느껴보세요.",
+        "homepage":  "http://daonda.letsnowgo.com/v2/calendar",
+        "reservation":  "",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%8B%A4%EC%98%A8%EB%8B%A4%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.7,
+        "stationDistanceBand":  "2km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.7km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "다온다펜션",
+                         "lat":  37.686938,
+                         "lon":  127.36922415,
+                         "address":  "경기 가평군 청평면 대성리 572-30",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 124-14",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EB%8B%A4%EC%98%A8%EB%8B%A4%ED%8E%9C%EC%85%98,37.686938,127.36922415/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "56",
+        "name":  "소란캠프",
+        "image":  "http://www.campmaeul.com/data/pension_out/13-DJI_0606.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=56",
+        "categories":  [
+                           "부대시설",
+                           "가족Hot"
+                       ],
+        "points":  [
+                       "단체팬션",
+                       "피크닉",
+                       "캠핑",
+                       "취사가능",
+                       "대형수영장",
+                       "풋살장"
+                   ],
+        "call":  "010-2213-1865",
+        "address":  "경기도 가평군 청평면 모꼬지로 82-20",
+        "info":  "맑은 자연 속 쉼표, 소란캠프에 오신 걸 환영합니다. 푸르른 숲과 하늘을 품은 이곳은 일상을 내려놓고 진짜 여유를 만나는 공간입니다. 감성 가득한 캠프닉과 아늑한 휴식 공간이 준비되어 있어 캠핑 초보자도 편안하게 즐길 수 있습니다. 별빛 가득한 밤 하루를 마무리하며 특별한 추억을 만들어보세요. 특별한 행복이 있는 소란캠프입니다.",
+        "homepage":  "http://sorancamp.co.kr/contents/main.html",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=sorancamp\u0026r_id=\u0026year=\u0026month=\u0026useStartDate=\u0026adt=\u0026lang=",
+        "naver":  "https://search.naver.com/search.naver?query=%EC%86%8C%EB%9E%80%EC%BA%A0%ED%94%84%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "네이버 확인 필요",
+        "rooms":  [
+
+                  ],
+        "stationDistanceKm":  1.3,
+        "stationDistanceBand":  "1.5km 이내",
+        "stationDistanceLabel":  "대성리역 1번출구 자동차 약 1.3km",
+        "stationDistanceMethod":  "카카오맵 자동차 길찾기",
+        "station":  {
+                        "name":  "대성리역1번출구",
+                        "lon":  127.37904611,
+                        "lat":  37.68392192,
+                        "x":  583588,
+                        "y":  1162463,
+                        "source":  "Kakao Map search"
+                    },
+        "mapPlace":  {
+                         "name":  "소란캠프",
+                         "lat":  37.68475552,
+                         "lon":  127.37362111,
+                         "address":  "경기 가평군 청평면 대성리 578-3",
+                         "roadAddress":  "경기 가평군 청평면 모꼬지로 82-20",
+                         "source":  "Kakao Map search"
+                     },
+        "mapRouteUrl":  "https://map.kakao.com/link/to/%EC%86%8C%EB%9E%80%EC%BA%A0%ED%94%84,37.68475552,127.37362111/from/%EB%8C%80%EC%84%B1%EB%A6%AC%EC%97%AD1%EB%B2%88%EC%B6%9C%EA%B5%AC,37.68392192,127.37904611"
+    },
+    {
+        "no":  "57",
+        "name":  "대성리 이음재",
+        "image":  "http://www.campmaeul.com/data/pension_out/이음재1.jpg",
+        "source":  "http://www.campmaeul.com/contents/pension.html?no=57",
+        "categories":  [
+                           "부대시설",
+                           "워크샵"
+                       ],
+        "points":  [
+                       "워크샵",
+                       "단체엠티",
+                       "노래방",
+                       "개별바베큐장"
+                   ],
+        "call":  "010-9128-2362",
+        "address":  "경기 가평군 청평면 모꼬지로 126",
+        "info":  "단체 여행의 정석, 대성리 이음재펜션에서 즐기는 완벽한 휴식! 안녕하세요! 쾌적함과 즐거움을 모두 잡은 대성리 이음재펜션을 소개합니다. 워크숍, MT에 제격인 넓은 인조잔디구장 완비, 도보 거리에 위치한 시원한 계곡, 함께 즐겨서 더 맛있는 우리들만의 바베큐 타임, 단체 인원을 넉넉하게 수용하는 여유로운 공간까지 신축 펜션만의 청결함과 단체 여행에 최적화된 부대시설로 최고의 만족을 드립니다. 대성리 이음재펜션에서 소중한 사람들과 함께 특별한 추억을 만들어보세요!",
+        "homepage":  "http://ieumjae.net",
+        "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=ieumjae\u0026r_id=\u0026year=\u0026month=\u0026useStartDate=\u0026adt=\u0026lang=",
+        "naver":  "https://search.naver.com/search.naver?query=%EB%8C%80%EC%84%B1%EB%A6%AC%20%EC%9D%B4%EC%9D%8C%EC%9E%AC%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
+        "priceStatus":  "실시간예약 요금 반영",
+        "rooms":  [
+                      {
+                          "room":  "노을",
+                          "price":  650000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "달빛",
+                          "price":  350000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "물결",
+                          "price":  750000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      },
+                      {
+                          "room":  "숲결",
+                          "price":  400000,
+                          "source":  "실시간예약 공개요금",
+                          "checkedAt":  "2026-06-03"
+                      }
+                  ],
+        "stationDistanceKm":  null,
+        "stationDistanceBand":  "거리 확인 필요",
+        "stationDistanceLabel":  "카카오맵 거리 확인 필요",
+        "stationDistanceMethod":  "카카오맵 장소 검색 실패",
+        "station":  {
+                        "lng":  127.37959,
+                        "name":  "대성리역",
+                        "source":  "OpenStreetMap/Mapcarta",
+                        "lat":  37.68385
+                    }
+    }
+]
