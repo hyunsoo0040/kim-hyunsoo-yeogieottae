@@ -1,2 +1,3 @@
 [build]
+  # Static web app: publish files from the repository root.
   publish = "."

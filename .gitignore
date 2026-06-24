@@ -1,1 +1,3 @@
 .netlify/
+
+# Local Netlify state is generated during deploys and should not be committed.
