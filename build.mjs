@@ -1,0 +1,17 @@
+import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
+import assert from "node:assert/strict";
+
+const stays = JSON.parse(readFileSync("data.json", "utf8").replace(/^\uFEFF/, ""));
+assert(stays.length && new Set(stays.map(item => item.no)).size === stays.length);
+const files = ["index.html", "styles.css", "app.js", "data.json",
+  "assets/lucide.min.js", "assets/lucide-LICENSE.txt", "assets/unavailable.svg"];
+for (const { no, name, image } of stays) {
+  assert.match(image, /^assets\/stay-\d+\.webp$/);
+  assert.equal(image, `assets/stay-${no}.webp`, name);
+  const bytes = readFileSync(image);
+  assert(bytes.toString("ascii", 8, 12) === "WEBP" && bytes.readUInt32LE(4) + 8 === bytes.length, name);
+  files.push(image);
+}
+mkdirSync("dist/assets", { recursive: true });
+for (const file of files) copyFileSync(file, `dist/${file}`);
+console.log(`Prepared ${stays.length} stays for deployment.`);

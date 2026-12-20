@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <rect width="600" height="360" fill="#f3f5f7"/>
+  <path d="M258 158l42-36 42 36m-72-9v43h60v-43" fill="none" stroke="#67778a" stroke-linejoin="round" stroke-width="6"/>
+  <text x="300" y="235" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#465668">사진을 불러올 수 없습니다</text>
+</svg>

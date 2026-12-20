@@ -2,8 +2,8 @@
     {
         "no":  "12",
         "name":  "모꼬지펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/238472916_erwSMa8t_03_DJI_0671_1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=12",
+        "image":  "assets/stay-12.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=12",
         "categories":  [
                            "워크샵",
                            "MD추천"
@@ -49,8 +49,8 @@
     {
         "no":  "13",
         "name":  "그린몽키펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_2.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=13",
+        "image":  "assets/stay-13.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=13",
         "categories":  [
                            "가성비",
                            "워크샵"
@@ -96,8 +96,8 @@
     {
         "no":  "14",
         "name":  "솔거펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_4.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=14",
+        "image":  "assets/stay-14.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=14",
         "categories":  [
                            "부대시설",
                            "워크샵"
@@ -143,8 +143,8 @@
     {
         "no":  "15",
         "name":  "하늘정원펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/02GPN_6761_1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=15",
+        "image":  "assets/stay-15.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=15",
         "categories":  [
                            "부대시설",
                            "워크샵"
@@ -190,8 +190,8 @@
     {
         "no":  "16",
         "name":  "꿈에그린펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_6.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=16",
+        "image":  "assets/stay-16.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=16",
         "categories":  [
                            "부대시설",
                            "워크샵"
@@ -238,8 +238,8 @@
     {
         "no":  "17",
         "name":  "메이드유펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_5.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=17",
+        "image":  "assets/stay-17.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=17",
         "categories":  [
                            "워크샵",
                            "테마\u0026커플"
@@ -325,8 +325,8 @@
     {
         "no":  "18",
         "name":  "펜션캠프원",
-        "image":  "http://www.campmaeul.com/data/pension_out/_8.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=18",
+        "image":  "assets/stay-18.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=18",
         "categories":  [
                            "가성비",
                            "테마\u0026커플"
@@ -372,8 +372,8 @@
     {
         "no":  "19",
         "name":  "초록나무펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_9.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=19",
+        "image":  "assets/stay-19.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=19",
         "categories":  [
                            "MD추천",
                            "테마\u0026커플"
@@ -419,8 +419,8 @@
     {
         "no":  "20",
         "name":  "늘푸른캠프",
-        "image":  "http://www.campmaeul.com/data/pension_out/6_r.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=20",
+        "image":  "assets/stay-20.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=20",
         "categories":  [
                            "가성비",
                            "테마\u0026커플"
@@ -466,8 +466,8 @@
     {
         "no":  "22",
         "name":  "라스블랑카스",
-        "image":  "http://www.campmaeul.com/data/pension_out/1_1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=22",
+        "image":  "assets/stay-22.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=22",
         "categories":  [
                            "부대시설",
                            "테마\u0026커플"
@@ -514,8 +514,8 @@
     {
         "no":  "23",
         "name":  "산그린펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_12.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=23",
+        "image":  "assets/stay-23.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=23",
         "categories":  [
                            "가성비",
                            "테마\u0026커플"
@@ -561,8 +561,8 @@
     {
         "no":  "27",
         "name":  "산과들에캠프",
-        "image":  "http://www.campmaeul.com/data/pension_out/산과들에.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=27",
+        "image":  "assets/stay-27.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=27",
         "categories":  [
                            "가성비",
                            "부대시설",
@@ -642,8 +642,8 @@
     {
         "no":  "31",
         "name":  "황소캠프",
-        "image":  "http://www.campmaeul.com/data/pension_out/_6.JPG",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=31",
+        "image":  "assets/stay-31.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=31",
         "categories":  [
                            "워크샵",
                            "테마\u0026커플"
@@ -675,8 +675,8 @@
     {
         "no":  "34",
         "name":  "별이보이는집",
-        "image":  "http://www.campmaeul.com/data/pension_out/별이보이는집(1).jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=34",
+        "image":  "assets/stay-34.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=34",
         "categories":  [
                            "MD추천",
                            "테마\u0026커플"
@@ -722,8 +722,8 @@
     {
         "no":  "38",
         "name":  "건아들펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/건아들1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=38",
+        "image":  "assets/stay-38.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=38",
         "categories":  [
                            "가성비",
                            "부대시설",
@@ -772,8 +772,8 @@
     {
         "no":  "39",
         "name":  "별그리고펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/m1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=39",
+        "image":  "assets/stay-39.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=39",
         "categories":  [
                            "MD추천",
                            "가족Hot"
@@ -819,8 +819,8 @@
     {
         "no":  "41",
         "name":  "A펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/1.png",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=41",
+        "image":  "assets/stay-41.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=41",
         "categories":  [
                            "워크샵",
                            "MD추천"
@@ -866,8 +866,8 @@
     {
         "no":  "44",
         "name":  "디투펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/_7.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=44",
+        "image":  "assets/stay-44.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=44",
         "categories":  [
                            "워크샵",
                            "MD추천"
@@ -914,8 +914,8 @@
     {
         "no":  "47",
         "name":  "모모268",
-        "image":  "http://www.campmaeul.com/data/pension_out/zz.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=47",
+        "image":  "assets/stay-47.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=47",
         "categories":  [
                            "워크샵",
                            "MD추천"
@@ -996,8 +996,8 @@
     {
         "no":  "49",
         "name":  "엠지(MZ)펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/1_1764054177877.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=49",
+        "image":  "assets/stay-49.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=49",
         "categories":  [
                            "워크샵",
                            "테마\u0026커플"
@@ -1044,8 +1044,8 @@
     {
         "no":  "50",
         "name":  "헤븐밸리",
-        "image":  "http://www.campmaeul.com/data/pension_out/_16.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=50",
+        "image":  "assets/stay-50.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=50",
         "categories":  [
                            "부대시설",
                            "가족Hot"
@@ -1116,8 +1116,8 @@
     {
         "no":  "51",
         "name":  "오래뜰펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/03DJI_0330_1_1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=51",
+        "image":  "assets/stay-51.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=51",
         "categories":  [
                            "가성비",
                            "테마\u0026커플"
@@ -1165,8 +1165,8 @@
     {
         "no":  "52",
         "name":  "화수목펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/237580714_dC7uWzq8_05.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=52",
+        "image":  "assets/stay-52.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=52",
         "categories":  [
                            "워크샵",
                            "가족Hot"
@@ -1212,8 +1212,8 @@
     {
         "no":  "53",
         "name":  "대성리펜션마루",
-        "image":  "http://www.campmaeul.com/data/pension_out/_17.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=53",
+        "image":  "assets/stay-53.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=53",
         "categories":  [
                            "부대시설",
                            "워크샵"
@@ -1259,8 +1259,8 @@
     {
         "no":  "54",
         "name":  "펜션대성랜드",
-        "image":  "http://www.campmaeul.com/data/pension_out/메인1번교체.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=54",
+        "image":  "assets/stay-54.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=54",
         "categories":  [
                            "가성비",
                            "워크샵"
@@ -1306,8 +1306,8 @@
     {
         "no":  "55",
         "name":  "다온다펜션",
-        "image":  "http://www.campmaeul.com/data/pension_out/89fb0fed5f8e47629e0df82584f03f3e.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=55",
+        "image":  "assets/stay-55.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=55",
         "categories":  [
                            "부대시설",
                            "MD추천"
@@ -1354,8 +1354,8 @@
     {
         "no":  "56",
         "name":  "소란캠프",
-        "image":  "http://www.campmaeul.com/data/pension_out/13-DJI_0606.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=56",
+        "image":  "assets/stay-56.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=56",
         "categories":  [
                            "부대시설",
                            "가족Hot"
@@ -1403,8 +1403,8 @@
     {
         "no":  "57",
         "name":  "대성리 이음재",
-        "image":  "http://www.campmaeul.com/data/pension_out/이음재1.jpg",
-        "source":  "http://www.campmaeul.com/contents/pension.html?no=57",
+        "image":  "assets/stay-57.webp",
+        "source":  "http://www.campmaeul.com/contents/pension_detail.html?no=57",
         "categories":  [
                            "부대시설",
                            "워크샵"

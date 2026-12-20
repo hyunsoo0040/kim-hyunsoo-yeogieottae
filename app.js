@@ -5,26 +5,67 @@ const state = {
   selectedCategories: new Set(),
   selectedPoints: new Set(),
   selectedDistances: new Set(),
-  favorites: new Set(JSON.parse(localStorage.getItem("hyunsu-favorites") || "[]")),
+  favorites: new Set(readStored("hyunsu-favorites", [])),
   matchMode: "all",
   query: "",
   sort: "recommended",
   selectedId: null,
   favoritesOnly: false,
-  prices: JSON.parse(localStorage.getItem("hyunsu-prices") || "{}"),
+  prices: readStored("hyunsu-prices", {}),
 };
+
+function readStored(key, fallback) {
+  try {
+    const value = JSON.parse(localStorage.getItem(key));
+    if (Array.isArray(fallback)) return Array.isArray(value) ? value : fallback;
+    return value && typeof value === "object" && !Array.isArray(value) ? value : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function saveStored(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    console.warn("브라우저 저장이 제한되어 이번 방문에만 변경 내용이 유지됩니다.");
+  }
+}
 
 const el = {};
 
 document.addEventListener("DOMContentLoaded", async () => {
   bindElements();
+  document.addEventListener("error", (event) => {
+    const image = event.target;
+    if (image instanceof HTMLImageElement && !image.dataset.fallback) {
+      image.dataset.fallback = "true";
+      image.alt += " 사진을 불러올 수 없습니다";
+      image.src = "./assets/unavailable.svg";
+    }
+  }, true);
+  await loadStays();
+});
+
+async function loadStays() {
+  el.cards.textContent = "숙소를 불러오는 중입니다…";
+  try {
+    const response = await fetch("./data.json", { signal: window.AbortSignal?.timeout?.(12000) });
+    if (!response.ok) throw new Error(response.status);
+    const items = await response.json();
+    if (!Array.isArray(items) || !items.length) throw new Error("숙소 목록 오류");
+    state.items = items;
+  } catch {
+    el.cards.innerHTML = '<p role="alert">숙소 목록을 불러오지 못했습니다. <button class="chip" type="button">다시 시도</button></p>';
+    el.cards.querySelector("button").addEventListener("click", loadStays);
+    return;
+  }
   bindEvents();
-  const response = await fetch("./data.json");
-  state.items = await response.json();
+  state.query = el.searchInput.value.trim().toLowerCase();
+  state.sort = el.sortSelect.value;
   renderFilters();
   render();
-  refreshIcons();
-});
+}
 
 function bindElements() {
   el.categoryFilters = document.querySelector("#categoryFilters");
@@ -334,7 +375,7 @@ function renderDetail() {
 
 function toggleFavorite(id) {
   state.favorites.has(id) ? state.favorites.delete(id) : state.favorites.add(id);
-  localStorage.setItem("hyunsu-favorites", JSON.stringify([...state.favorites]));
+  saveStored("hyunsu-favorites", JSON.stringify([...state.favorites]));
   render();
 }
 
@@ -359,7 +400,7 @@ function distanceValue(item) {
 }
 
 function savePrices() {
-  localStorage.setItem("hyunsu-prices", JSON.stringify(state.prices));
+  saveStored("hyunsu-prices", JSON.stringify(state.prices));
 }
 
 function unique(values) {
