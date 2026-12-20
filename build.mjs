@@ -13,7 +13,11 @@ for (const { no, name, image } of stays) {
   assert(bytes.toString("ascii", 8, 12) === "WEBP" && bytes.readUInt32LE(4) + 8 === bytes.length, name);
   files.push(image);
 }
-files.push("finder.css","party.html","party.mjs","rooms.mjs","pension.html",...rooms.map(room=>room.photo));
+const {listings} = JSON.parse(readFileSync("seoul.json","utf8"));
+assert.equal(new Set(listings.map(r=>r.district)).size,25);
+assert.equal(new Set(listings.map(r=>r.id)).size,listings.length);
+assert(listings.every(r=>/^\d+$/.test(r.id)&&r.station&&Number.isFinite(r.meters)));
+files.push("seoul.json","finder.css","party.html","party.mjs","rooms.mjs","pension.html",...rooms.map(room=>room.photo));
 mkdirSync("dist/assets", { recursive: true });
 for (const file of files) copyFileSync(file, `dist/${file}`);
 console.log(`Prepared ${stays.length} stays for deployment.`);

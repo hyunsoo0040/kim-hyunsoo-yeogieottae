@@ -83,3 +83,15 @@ form{margin-top:24px}
 .row select{padding:9px;font-size:13px}
 .row label{font-size:13px}
 }
+.searchbar{display:grid;grid-template-columns:1fr minmax(135px,20%) auto;gap:12px;margin-bottom:16px}
+.searchbar input{padding:16px}
+#catalog{color:var(--muted);font-size:14px;line-height:1.6;margin:5px 0 20px}
+.body{overflow-wrap:anywhere}
+.tags{margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#more{display:block;margin:0 auto 40px;padding:15px 46px;color:var(--green);font-weight:bold}
+.row{flex-wrap:wrap}
+@media(max-width:700px){
+.searchbar{grid-template-columns:1fr auto}
+.searchbar input{grid-column:1/-1}
+.row select{margin:8px 0 0;width:100%}
+}
