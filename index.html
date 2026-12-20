@@ -1,113 +1,57 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Accommodation search and filtering web app using structured JSON data.">
-    <title>김현수의 여기어때</title>
-    <link rel="stylesheet" href="./styles.css">
-    <script src="./assets/lucide.min.js" defer></script>
-    <script src="./app.js" defer></script>
-  </head>
-  <body>
-    <header class="topbar">
-      <div class="brand" aria-label="김현수의 여기어때">
-        <div class="logo-lockup">
-          <div class="logo-mark">
-            <span class="logo-pin"><i data-lucide="map-pin-house"></i></span>
-            <span class="logo-route"></span>
-          </div>
-          <div class="logo-copy">
-            <div class="logo-kicker">DAESEONG-RI STAY FINDER</div>
-            <h1><span>김현수의</span> 여기어때</h1>
-          </div>
-        </div>
-        <div class="brand-badge">
-          <i data-lucide="train-front"></i>
-          <span>역거리 · point · 가격 비교</span>
-        </div>
-      </div>
-      <div class="top-actions">
-        <button id="favoriteViewButton" class="top-button" type="button">
-          <i data-lucide="heart"></i>
-          찜한 숙소
-          <span id="favoriteCount">0</span>
-        </button>
-        <a class="icon-link" href="http://www.campmaeul.com/" target="_blank" rel="noreferrer" title="원본 사이트">
-          <i data-lucide="external-link"></i>
-        </a>
-      </div>
-    </header>
-
-    <main class="layout">
-      <aside class="filters">
-        <div class="filter-head">
-          <h2>조건</h2>
-          <button id="resetFilters" class="ghost-button" type="button">
-            <i data-lucide="rotate-ccw"></i>
-            초기화
-          </button>
-        </div>
-
-        <label class="search-box">
-          <i data-lucide="search"></i>
-          <input id="searchInput" type="search" placeholder="숙소명, 주소, 특징 검색">
-        </label>
-
-        <section>
-          <div class="section-title">
-            <span>대성리역 거리</span>
-            <small id="distanceCount"></small>
-          </div>
-          <div id="distanceFilters" class="chip-grid"></div>
-        </section>
-
-        <section>
-          <div class="section-title">
-            <span>분류</span>
-            <small id="categoryCount"></small>
-          </div>
-          <div id="categoryFilters" class="chip-grid"></div>
-        </section>
-
-        <section>
-          <div class="section-title">
-            <span>Point</span>
-            <small id="pointCount"></small>
-          </div>
-          <div class="segmented" role="group" aria-label="point match mode">
-            <button id="matchAll" class="active" type="button">모두 포함</button>
-            <button id="matchAny" type="button">하나라도 포함</button>
-          </div>
-          <div id="pointFilters" class="chip-grid point-list"></div>
-        </section>
-      </aside>
-
-      <section class="results">
-        <div class="summary-row">
-          <div>
-            <strong id="resultCount">0개</strong>
-            <span>숙소 표시 중</span>
-          </div>
-          <select id="sortSelect" aria-label="정렬">
-            <option value="recommended">추천순</option>
-            <option value="distance">대성리역 가까운순</option>
-            <option value="name">이름순</option>
-            <option value="price">가격 입력순</option>
-          </select>
-        </div>
-        <div id="cards" class="cards"></div>
-      </section>
-    </main>
-
-    <div id="detailModal" class="modal" aria-hidden="true">
-      <div class="modal-backdrop" data-close-detail></div>
-      <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
-        <button class="modal-close" type="button" data-close-detail title="닫기">
-          <i data-lucide="x"></i>
-        </button>
-        <div id="detailPanel"></div>
-      </article>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김현수의 여기어때 | 장소대관 도우미</title>
+  <link rel="stylesheet" href="./finder.css">
+  <script defer src="./assets/lucide.min.js"></script>
+</head>
+<body class="home">
+<header><a class="brand" href="./"><i data-lucide="map-pin-house"></i> 김현수의 여기어때</a><button id="edit" hidden>이름 변경</button></header>
+<main>
+  <section id="welcome">
+    <div class="cover"><span>경기 가평 · 대성리</span></div>
+    <div class="intro">
+      <small>장소대관 도우미</small>
+      <h1>어디서 <br>만날까요<span>?</span></h1>
+      <p>함께 머물 펜션부터 서울의 파티룸까지,<br>모임에 맞는 장소를 찾아보세요.</p>
+      <form id="start">
+        <label for="nickname">이름 또는 닉네임</label>
+        <input id="nickname" maxlength="20" required pattern=".*\S.*" placeholder="이름을 입력해 주세요" autocomplete="off">
+        <button class="primary">시작하기 <i data-lucide="arrow-right"></i></button>
+      </form>
     </div>
-  </body>
-</html>
+  </section>
+  <section id="choose" hidden>
+    <small>장소 선택</small>
+    <h1><span id="who"></span>님. 어떤 장소를 찾으시나요?</h1>
+    <div class="choices">
+      <a href="./pension.html"><b>경기 가평</b><strong>대성리 펜션</strong><em>대성리역 거리 · 숙소 특징 · 객실 가격</em><i data-lucide="arrow-up-right"></i></a>
+      <a href="./party.html"><b>서울 마포 · 서대문</b><strong>서울 파티룸</strong><em>가까운 역 · 예약 가능 시간 · 인원별 요금</em><i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </section>
+</main>
+<script>
+const field=document.querySelector("#nickname");
+function show(name){
+  document.querySelector("#who").textContent=name;
+  document.querySelector("#welcome").hidden=!!name;
+  document.querySelector("#choose").hidden=document.querySelector("#edit").hidden=!name;
+  field.value=name;
+}
+try{show(sessionStorage.getItem("venue-name")||"")}catch{}
+document.querySelector("#start").onsubmit=e=>{
+  e.preventDefault();
+  const name=field.value.trim();
+  if(!name)return field.focus();
+  try{sessionStorage.setItem("venue-name",name)}catch{}
+  show(name);
+};
+document.querySelector("#edit").onclick=()=>{
+  try{sessionStorage.removeItem("venue-name")}catch{}
+  show("");field.focus();
+};
+window.addEventListener("DOMContentLoaded",()=>window.lucide?.createIcons());
+</script>
+</body></html>

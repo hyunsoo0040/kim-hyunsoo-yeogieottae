@@ -1,4 +1,5 @@
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
+import {rooms} from "./rooms.mjs";
 import assert from "node:assert/strict";
 
 const stays = JSON.parse(readFileSync("data.json", "utf8").replace(/^\uFEFF/, ""));
@@ -12,6 +13,7 @@ for (const { no, name, image } of stays) {
   assert(bytes.toString("ascii", 8, 12) === "WEBP" && bytes.readUInt32LE(4) + 8 === bytes.length, name);
   files.push(image);
 }
+files.push("finder.css","party.html","party.mjs","rooms.mjs","pension.html",...rooms.map(room=>room.photo));
 mkdirSync("dist/assets", { recursive: true });
 for (const file of files) copyFileSync(file, `dist/${file}`);
 console.log(`Prepared ${stays.length} stays for deployment.`);
