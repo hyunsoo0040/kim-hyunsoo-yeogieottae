@@ -37,7 +37,9 @@
 브라우저가 `data.json`을 읽을 수 있도록 프로젝트 폴더에서 로컬 서버를 실행합니다.
 
 ```bash
-python -m http.server 8000
+npm ci
+npm run build
+python -m http.server 8000 --directory dist
 ```
 
 명령어를 실행한 뒤 브라우저에서 아래 주소로 들어갑니다.
@@ -97,7 +99,17 @@ http://localhost:8000
 함수까지 로컬에서 테스트하려면 Node.js 20 이상과 Netlify CLI로 `node build.mjs` 후 `netlify dev --dir dist`를 실행합니다. Python 서버에서는 업체 일정 조회가 지원되지 않습니다.
 `node --test availability.test.mjs`로 날짜 경계와 시간 충돌 처리를 확인합니다.
 
+## 비교, 지도 및 모임 투표
+
+찜한 장소를 최대 6곳까지 비교합니다. 표의 1인당 가격은 선택 인원으로 단순 분할하고 원 단위로 올림합니다. 요금이 미확인인 경우 금액을 추정하지 않습니다.
+지도는 Leaflet 및 Leaflet.markercluster와 OpenStreetMap을 사용합니다. `geo.json`은 기존 장소와 네이버 장소, 역 좌표를 사용하며 펜션은 `mapPlace`를 사용합니다. 중간 지점은 출발역 중 가장 먼 역과의 직선거리가 짧은 장소를 우선합니다. 모임 유형은 검색어 일치 기준입니다.
+
+투표 링크는 2~6곳의 후보 ID를 담은 투표를 조회합니다. 링크 소지자는 투표 및 집계 확인이 가능합니다. Netlify Blobs에 투표별 후보 ID, 생성 시각, 브라우저별 임의 키와 선택 ID를 저장합니다. 투표마다 다른 브라우저 키를 사용하며 로그인 기반 중복 투표 방지와 자동 만료는 없습니다. 운영 도메인은 meetings, 미리보기는 meeting-previews 저장소를 사용합니다.
+
 ## 배포
+
+처음 설치 시 `npm ci`를 실행하고 `npm test`와 `npm run build`로 검증합니다. 로컬 정적 서버는 의존성을 복사한 dist 폴더에서 실행합니다. 예약 조회와 투표에는 Netlify 함수가 필요합니다.
+
 
 [운영 사이트](https://kim-hyunsoo-yeogieottae.netlify.app/)는 Netlify에서 제공합니다.
 숙소별 사진은 대성리펜션마을의 상세 페이지(`data.json`의 `source`)에서 확인한 대표 이미지입니다.

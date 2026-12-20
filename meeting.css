@@ -1,0 +1,98 @@
+:root{--green:#07684f;--ink:#192e29;--line:#dde6e1;--muted:#62726e}
+.stayNav{background:white;border-bottom:1px solid var(--line)}
+.stayNav nav,.stayTitle,.stayBar,.meetTools,.meetingHead,.shareButtons,.voteRow,.stayNav a,.meetTools button{display:flex;align-items:center;gap:10px}
+.stayNav nav,.layout.stays{width:min(1180px,92%);margin:auto}
+.stayNav nav{height:74px;gap:28px}
+.stayNav a{text-decoration:none;font-size:14px;font-weight:700}
+.stayNav .stayLogo{margin-right:auto;font-size:20px;letter-spacing:-.065em}
+.stayLogo svg{width:34px;height:34px;padding:6px;color:white;background:var(--green);border-radius:11px}
+.stayNav .top-button{border-radius:25px}
+.layout.stays{display:block;padding:0 0 42px}
+.stayTitle{justify-content:space-between;padding:38px 0 22px}
+.stayTitle small{color:var(--green);font-weight:bold}
+.stayTitle h1{font-size:44px;letter-spacing:-.065em;margin-top:6px}
+.stayTitle .search-box{margin:0;background:white;border-radius:26px;width:min(400px,45%)}
+.stayBar{flex-wrap:wrap;padding:14px 19px;background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:16px;font-size:14px;font-weight:bold}
+.stayBar select{margin-left:6px}
+#openFilters,#doneFilters,.meeting .go,#origins .go{background:var(--green);color:white;border-radius:11px;border:0;padding:12px 18px;font-weight:bold;cursor:pointer}
+#openFilters{margin-left:auto}
+.stays .section-title{font-size:14px}
+#distanceCount{display:none}
+.stays .chip{border-radius:18px}
+.stays .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.stays .card{border-radius:20px;box-shadow:none}
+.stays .card-image{aspect-ratio:1.68}
+.stays .card-body{padding:20px}
+.stays .card h3{font-size:21px;letter-spacing:-.055em}
+.stays .meta{line-height:1.65;color:var(--green)}
+#stayFilters{position:fixed;inset:0;margin:auto;width:min(520px,94vw);height:auto;max-height:85dvh;border-radius:22px;padding:0 20px 20px}
+#stayFilters .filter-head{position:sticky;top:0;background:white;padding:16px 0;z-index:1}
+#stayFilters .point-list{max-height:none}
+dialog::backdrop{background:#10282085;backdrop-filter:blur(3px)}
+body:has(dialog[open]){overflow:hidden}
+.meetTools{flex-wrap:wrap;margin:14px 0 18px}
+.meetTools button,.meetTools select,.meeting button,#undo,#clearMid,#cancelMid{display:inline-flex;justify-content:center;align-items:center;background:#fff;color:var(--green);border:1px solid var(--line);border-radius:12px;min-height:40px;padding:8px 14px;font-size:14px;cursor:pointer;font-weight:700}
+.meetTools button:hover,.meeting button:hover{background:#e6f5ee;color:var(--green)}
+.meetTools svg{width:17px;height:17px}
+.tools{margin-bottom:12px}
+#tip,.midLabel,#originError{font-size:14px;color:var(--green);margin:8px 0}
+#originList{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#originList input,#invite{padding:12px;border-radius:10px;border:1px solid var(--line);width:100%;font:inherit}
+#undo{display:block;margin:14px auto}
+dialog.meeting{padding:0;max-width:94vw;width:min(92vw,780px);max-height:88dvh;color:var(--ink);border:none;border-radius:20px;overflow:auto;word-break:keep-all}
+.meetingHead{background:white;justify-content:space-between;padding:14px 20px;position:sticky;top:0;z-index:1200;border-bottom:1px solid var(--line)}
+.meeting h2{font-size:21px}
+#meetingBody{padding:16px 20px 24px}
+.meeting p{color:var(--muted);margin:6px 0 14px;font-size:14px;line-height:1.6}
+#pick{display:flex;gap:8px;flex-wrap:wrap;max-height:150px;overflow:auto}
+#pick label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:14px;cursor:pointer}
+#pick input{width:17px;height:17px;accent-color:var(--green)}
+#chart{overflow:auto;margin:16px 0}
+.meeting table{border-spacing:0;font-size:14px;line-height:1.6;width:100%}
+.meeting td,.meeting th{padding:10px;border-bottom:1px solid var(--line);min-width:144px;vertical-align:top}
+.meeting th{min-width:66px;position:sticky;left:0;background:#eff6f1}
+.meeting tr:first-child td{font-weight:bold;color:var(--green)}
+.meeting button:disabled{opacity:.5;cursor:default}
+.voteRow{padding:12px 0;border-bottom:1px solid var(--line)}
+.voteRow button:first-child{margin-right:auto;text-align:left;justify-content:start;border:none;padding-left:0}
+.voteRow strong,.voteRow button:last-child{flex-shrink:0}
+.shareButtons{margin-top:12px}
+#venueMap{height:min(55dvh,510px);width:100%;border-radius:12px;isolation:isolate}
+#venueMap a{display:inline-block}
+#venueMap .leaflet-popup-content button{display:block;padding:6px}
+@media(max-width:930px){.stays .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+.stayNav nav{height:62px;gap:10px}
+.stayNav a,.stayNav .top-button{font-size:12px;gap:4px}
+.stayNav .stayLogo{font-size:16px}
+.stayLogo svg{width:28px;height:28px;padding:5px}
+.stayNav .top-button{padding:6px}
+.stayTitle{display:block;padding:20px 0 12px}
+.stayTitle h1{font-size:32px;margin-bottom:12px}
+.stayTitle .search-box{width:100%}
+.stayBar{font-size:12px;padding:9px;gap:7px;display:grid;grid-template-columns:1fr 1fr}
+.stayBar select{padding:0 4px;font-size:13px;margin:0}
+.stayBar label{display:flex;align-items:center;justify-content:space-between;gap:3px}
+#openFilters{margin:0;padding:10px}
+.stays .summary-row{flex-direction:row;align-items:center}
+.stays .cards{grid-template-columns:minmax(0,1fr)}
+.stays .card-body{padding:15px}
+.meetTools{gap:6px;margin:10px 0}
+.meetTools button,.meetTools select{padding:7px 10px;font-size:13px;gap:4px}
+.meetTools select{flex:1}
+.stays .chip{padding:0 8px;font-size:12px}
+#meetingBody{padding:12px}
+.meeting td{min-width:121px}
+}
+@media(max-width:370px){.stayNav nav a:nth-child(2){display:none}}
+
+#venueMap .groupPin,#venueMap .venuePin{border-radius:50%;background:#05694f;color:white;display:grid;place-items:center;border:2px solid #fff;font:bold 13px Arial;box-shadow:0 0 0 4px #057a5138}
+#venueMap .venuePin{background:#176e57;box-shadow:0 1px 6px #152f2360}
+#venueMap .leaflet-control-zoom a{display:block}
+.focusCard{width:min(100%,420px);grid-column:1/-1;margin:auto}
+#backToResults{margin-bottom:16px;padding:10px;color:var(--green)}
+@media(max-width:680px){
+.meetTools:has(#occasion){display:grid;grid-template-columns:1fr 1fr}
+.meetTools select{min-width:0;width:100%;text-align:center}
+.stayBar label select{flex:1;min-width:0}
+}

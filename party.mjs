@@ -1,3 +1,4 @@
+import {meetingTools,split} from "./tools.mjs";
 import {rooms,kst,shift} from "./rooms.mjs";
 const el=id=>document.getElementById(id);
 const won=n=>n.toLocaleString("ko-KR")+"원";
@@ -67,23 +68,65 @@ function restore(){
     if(id==="district")stations();
   }
 }
+let mapChoice=null;
+let geo={stations:{},points:{}},origins=[];
+const themes={생일파티:/생일|파티용품/,회식:/회식|워크샵|회식장소|단체모임|바베큐|바비큐/,엠티:/엠티|mt|단체|올나잇/,게임:/게임|스위치|플스|보드게임/,브라이덜샤워:/브라이덜|브라이드/};
+const titleOf=r=>r.nv?r.nv.name+(r.brand&&!r.slug?" · "+r.name:""):[r.brand,r.name].filter(Boolean).join(" ");
+function mapUrl(r){
+  return r.nv?"https://map.naver.com/p/entry/place/"+r.nv.place:"https://map.naver.com/p/search/"+encodeURIComponent([r.district,r.area,titleOf(r)].join(" "));
+}
+function descriptor(r){
+  const rate=r.total||r.hourly||r.package;
+  const unit=r.total?"예상 총액":r.hourly?"시간당 최저":"패키지 최저";
+  return {id:r.id,name:titleOf(r),point:r.point,distance:r.station+" 직선 "+r.meters+"m",
+    size:r.max?"최대 "+r.max+"명":"",tags:r.tags,status:r.state||"예약 미연동",
+    cost:rate?won(rate)+" "+unit:"",split:rate?split(rate,guests.value)+" · "+unit:"",
+    url:r.nv?.booking||r.url||mapUrl(r)};
+}
+function focusVenue(id){
+  mapChoice=id;
+  render(true);
+  el("cards").scrollIntoView({block:"start"});
+}
+const meeting=meetingTools("party",()=>[...rooms.map(quote),...candidates].map(descriptor),id=>favorites.has(id),focusVenue);
+el("mapView").onclick=()=>meeting.mapView(results.map(descriptor));
+el("occasion").onchange=()=>{el("sort").value="naver";render()};
+el("midpoint").onclick=()=>{
+  el("originList").innerHTML=Array.from({length:6},(_,i)=>`<input aria-label="출발역 ${i+1}" list="rail" placeholder="출발역 ${i+1}${i>=2?" (선택)":""}" value="${escape(origins[i])}" ${i<2?"required":""}>`).join("");
+  el("originError").textContent="";el("midDialog").showModal();
+};
+el("cancelMid").onclick=()=>el("midDialog").close();
+el("clearMid").onclick=()=>{origins=[];el("midDialog").close();render()};
+el("origins").onsubmit=e=>{
+  e.preventDefault();
+  const names=[...el("originList").children].map(i=>i.value.trim()).filter(Boolean).map(n=>n.endsWith("역")?n:n+"역");
+  if(names.length<2||names.some(n=>!Object.hasOwn(geo.stations,n))){
+    el("originError").textContent="목록에서 출발역을 두 곳 이상 선택하세요.";return;
+  }
+  origins=names;el("sort").value="naver";el("midDialog").close();render();
+};
+function farthest(r){
+  if(!r.point)return Infinity;
+  return Math.max(...origins.map(name=>{
+    const [y,x]=geo.stations[name];return Math.hypot((y-r.point[0])*111.2,(x-r.point[1])*88.2);
+  }));
+}
 function info(r){
   if(r.brand){
     const {s,total,extra}=r;
     return `<div class="bill"><p>${s?escape(s.time):r.state}</p>
-      ${total!=null?`<p>기본 ${s.included}인 ${won(s.base)} · ${s.extra?"추가 1인 "+won(s.extra)+" × "+extra+"명":"추가 불가"}</p><strong>${won(total)}</strong> <span>${guests.value}명 예상 총액</span>`:`<strong>${r.state}</strong>`}</div>`;
+      ${total!=null?`<p>기본 ${s.included}인 ${won(s.base)} · ${s.extra?"추가 1인 "+won(s.extra)+" × "+extra+"명":"추가 불가"}</p><strong>${won(total)}</strong> <span>${guests.value}명 예상 총액</span><p>1인 약 ${split(total,guests.value)}</p>`:`<strong>${r.state}</strong>`}</div>`;
   }
   return `<div class="bill">${r.hourly||r.package?`
     <strong>${won(r.hourly||r.package)}~</strong> <span>${r.hourly?"시간당":"패키지"} 참고가</span>
-    <p class="rateSource">스페이스클라우드 최저가 · 날짜 미반영</p>
+    <p>1인 약 ${split(r.hourly||r.package,guests.value)} · ${r.hourly?"시간당":"패키지"} 단순 분할</p><p class="rateSource">스페이스클라우드 최저가 · 날짜 미반영</p>
     ${r.hourly&&r.package?`<p>패키지 ${won(r.package)}~</p>`:""}`:
     `<strong>요금 확인 필요</strong><p>${r.nv?.booking?"네이버 예약에서 날짜별 요금 확인":"업체에 이용 요금 문의"}</p>`}</div>`;
 }
 function card(r){
   const nv=r.nv;
-  const title=nv?nv.name+(r.brand&&!r.slug?" · "+r.name:""):[r.brand,r.name].filter(Boolean).join(" ");
-  const search=encodeURIComponent([r.district,r.area,title].filter(Boolean).join(" "));
-  const map=nv?"https://map.naver.com/p/entry/place/"+nv.place:"https://map.naver.com/p/search/"+search;
+  const title=titleOf(r);
+  const map=mapUrl(r);
   const photo=r.photo||(nv?.photo?"https://search.pstatic.net/common/?autoRotate=true&type=w560_sharpen&src="+encodeURIComponent(nv.photo):
     r.image?"https://formeqly4682.edge.naverncp.com"+r.image+"?type=w&w=320&quality=90&autorotate=true":"./assets/unavailable.svg");
   const state=r.brand?r.state:r.max<Number(guests.value)&&r.max?"인원 초과":nv?"네이버 플레이스":"장소명 미확인";
@@ -95,6 +138,7 @@ function card(r){
     </div>
     <div class="body">
       <div class="location">${escape(r.district)} · ${escape(r.station)} 직선 ${r.meters??"–"}m${r.walk?" · 도보 "+(r.range?"1~":"")+r.walk+"분":""}</div>
+      ${origins.length&&r.point?`<p class="midLabel">가장 먼 출발역에서 직선 ${r.farthest.toFixed(1)}km</p>`:""}
       <h3><a href="${map}" target="_blank" rel="noreferrer">${escape(title)}</a></h3>
       <p class="address">${escape(nv?.address||r.area)}</p>
       <div class="tags">${r.max?`<span>최대 ${r.max}명</span>`:""}${tags.map(t=>`<span>${t}</span>`).join("")}</div>
@@ -130,6 +174,8 @@ async function getJSON(file){
 async function catalog(){
   try{
     const [{listings},places]=await Promise.all([getJSON("./seoul.json"),getJSON("./naver.json")]);
+    geo=await getJSON("./geo.json").catch(()=>({points:{},stations:{}}));
+    el("rail").innerHTML=Object.keys(geo.stations).sort((a,b)=>a.localeCompare(b,"ko")).map(n=>`<option value="${escape(n)}"></option>`).join("");
     const ids=new Set(listings.map(r=>r.id));
     const byId=new Map(places.filter(n=>n.source).map(n=>[n.source,n]));
     const linkedIds=new Set(Object.values(sourceIds));
@@ -146,13 +192,14 @@ async function catalog(){
       if(match)Object.assign(room,{nv:match.nv,district:match.district,area:match.area,meters:match.meters,aliases:match.name+" "+match.tags});
     }
     for(const r of [...rooms,...candidates]){
+      r.point=geo.points[sourceIds[r.id]||r.id];
       r.search=normalize(["서울","파티룸",r.brand,r.name,r.nv?.name,r.nv?.address,r.tags,r.district,r.area,r.station,r.aliases].join(" "));
     }
     for(const district of [...new Set(listings.map(r=>r.district))].sort((a,b)=>a.localeCompare(b,"ko"))){
       el("district").add(new Option(district));
     }
     stations();restore();ready=true;
-    load();
+    load();meeting.init();
   }catch{
     el("count").textContent="목록을 불러오지 못했어요";
     el("catalog").innerHTML='<button>다시 시도</button>';
@@ -167,27 +214,39 @@ function append(start){
 }
 function render(preserveLimit=false){
   if(!ready)return;
+  if(preserveLimit!==true)mapChoice=null;
   const live=rooms.map(quote);
   const district=el("district").value,station=el("station").value,dist=Number(filters.walk);
   const terms=el("query").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  results=[...live,...candidates].filter(r=>
+  const scope=[...live,...candidates].filter(r=>
     (!district||r.district===district)&&(!station||r.station===station)&&
     (!dist||(dist<10?r.walk<=dist:r.meters<=dist))&&
-    (!filters.linked||r.brand)&&(!el("available").checked||r.ok)&&
+    (!filters.linked||r.brand)&&
     (!filters.verified||r.nv)&&(!el("bookable").checked||r.nv?.booking)&&
     (!el("capacity").checked||r.max>=Number(guests.value))&&
     (!filters.budget||r.hourly>0&&r.hourly<=Number(filters.budget))&&
     (!favoritesOnly||favorites.has(r.id))&&
     filters.features.every(k=>features[k].test(r.search))&&terms.every(t=>r.search.includes(t)));
+  const linked=scope.filter(r=>r.brand), checked=linked.filter(r=>r.s), failed=linked.length-checked.length;
+  const only=el("available").checked;
+  results=only?scope.filter(r=>r.ok):scope;
+  const theme=themes[el("occasion").value];
+  if(origins.length)for(const r of results)r.farthest=farthest(r);
   const key={walk:"meters",price:"total",hourly:"hourly",package:"package"}[el("sort").value];
   const rank=r=>r.nv?.booking?0:r.nv?1:2;
-  results.sort((a,b)=>(key?(a[key]??Infinity)-(b[key]??Infinity):rank(a)-rank(b))||
+  results.sort((a,b)=>(origins.length?a.farthest-b.farthest:0)||
+    (theme?Number(theme.test(b.search))-Number(theme.test(a.search)):0)||(key?(a[key]??Infinity)-(b[key]??Infinity):rank(a)-rank(b))||
     (a.meters??Infinity)-(b.meters??Infinity));
   el("count").textContent=results.length.toLocaleString("ko-KR")+"곳";
   el("catalog").textContent="네이버 예약 "+results.filter(r=>r.nv?.booking).length+"곳";
-  const unknown=live.filter(r=>!r.s).length;
-  el("status").textContent=loading?"빈 시간 조회 중…":!date.validity.valid?"날짜를 확인해 주세요.":
-    (data?data.checked+" 기준 · 날짜별 조회 "+(live.length-unknown)+"곳 · 그 외 참고가":"날짜별 예약 조회 실패");
+  const missing=scope.length-linked.length;
+  el("tip").textContent=[origins.length?origins.join(" · ")+" 출발 · 최장 직선거리 짧은 순":"",theme?el("occasion").value+" 관련 키워드 우선":"",origins.length||theme?"이후 "+el("sort").selectedOptions[0].textContent:""].filter(Boolean).join("  /  ");
+  const summary=!scope.length?"조건에 맞는 후보 없음":!linked.length?"현재 조건에서 날짜별 예약 미연동":
+    loading?"예약 조회 중…":!date.validity.valid?"이용 날짜를 확인하세요":
+    [data?.checked,checked.length+"곳 조회",failed?failed+"곳 조회 실패":"",missing?missing+"곳 미연동":""].filter(Boolean).join(" · ");
+
+  el("status").textContent=summary;
+  el("refresh").hidden=!linked.length;
   el("favCount").textContent=favorites.size;
   el("faves").setAttribute("aria-pressed",favoritesOnly);
   const applied=[filters.walk&&el("walk").querySelector('option[value="'+Number(filters.walk)+'"]')?.text,
@@ -195,9 +254,27 @@ function render(preserveLimit=false){
   el("filterCount").textContent=applied.length||"";
   el("active").textContent=applied.join("  ·  ");
   el("cards").replaceChildren();
+  const selected=results.find(r=>r.id===mapChoice);
+  if(selected){
+    el("cards").innerHTML='<div class="focusCard"><button class="go" id="backToResults">← 전체 검색 결과</button>'+card(selected)+'</div>';
+    el("more").hidden=true;icons();
+    el("backToResults").onclick=()=>{mapChoice=null;render()};
+    return;
+  }
+  mapChoice=null;
   if(preserveLimit!==true)limit=pageSize;
   append(0);
-  if(!results.length)el("cards").innerHTML=`<div class="empty">${loading?"조회 중입니다…":favoritesOnly&&!favorites.size?"하트를 눌러 관심 있는 장소를 저장해 보세요.":"조건에 맞는 장소가 없어요. 필터를 조정해 보세요."}</div>`;
+  if(!results.length){
+    let message="조건에 맞는 장소가 없어요. 필터를 조정해 보세요.";
+    if(favoritesOnly&&!favorites.size)message="하트를 눌러 관심 있는 장소를 저장해 보세요.";
+    else if(only&&scope.length){
+      message=!linked.length?"이 지역과 조건에는 예약 일정을 확인할 수 있는 공간이 없습니다.":loading?"조회 중입니다…":
+        !date.validity.valid?"날짜를 확인하세요.":failed?"일부 또는 전체 조회에 실패했습니다. 다시 조회해 주세요.":
+        checked.every(r=>r.state==="예약 불가")?"일정이 연동된 장소는 해당 시간에 예약할 수 없습니다.":"연동된 장소의 시간 또는 인원 조건을 확인하세요.";
+    }
+    el("cards").innerHTML=`<div class="empty">${message}${only?'<button id="undo">예약 가능 필터 해제</button>':""}</div>`;
+    if(only)el("undo").onclick=()=>{el("available").checked=false;render()};
+  }
   save();
 }
 el("more").onclick=()=>{limit+=pageSize;append(limit-pageSize)};
@@ -234,7 +311,7 @@ el("query").oninput=render;
 el("reset").onclick=()=>{
   for(const id of ["district","station","sort","period"])el(id).selectedIndex=0;
   for(const id of ["available","bookable","capacity"])el(id).checked=false;
-  filters={...defaults};favoritesOnly=false;
+  origins=[];el("occasion").value="";filters={...defaults};favoritesOnly=false;
   el("query").value="";
   guests.value="5";
   date.value=shift(kst().slice(0,10),1);

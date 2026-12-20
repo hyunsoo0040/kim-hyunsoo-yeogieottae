@@ -7,6 +7,11 @@
   <link rel="stylesheet" href="./party.css">
   <script defer src="./assets/lucide.min.js"></script>
   <script type="module" src="./party.mjs"></script>
+  <link rel="stylesheet" href="./leaflet.css">
+  <link rel="stylesheet" href="./MarkerCluster.css">
+  <link rel="stylesheet" href="./meeting.css">
+  <script defer src="./leaflet.js"></script>
+  <script defer src="./leaflet.markercluster.js"></script>
 </head>
 <body>
   <header>
@@ -39,6 +44,20 @@
       <label class="chip"><input id="capacity" type="checkbox"><i data-lucide="users"></i>인원 충족</label>
       <button id="reset"><i data-lucide="rotate-ccw"></i>초기화</button>
     </div>
+    <div class="meetTools">
+    <button id="mapView"><i data-lucide="map"></i>지도</button>
+    <button id="compare"><i data-lucide="columns-2"></i>찜 비교 · 투표</button>
+    <button id="midpoint"><i data-lucide="route"></i>중간 지점</button>
+    <select id="occasion" aria-label="모임별 추천"><option value="">모임별 추천</option><option>생일파티</option><option>회식</option><option>엠티</option><option>게임</option><option>브라이덜샤워</option></select>
+    </div>
+    <div id="tip"></div>
+    <dialog id="midDialog"><form id="origins">
+      <div class="line"><h2>어디에서 출발하나요?</h2><button type="button" id="cancelMid">닫기</button></div>
+      <p>2~6개의 출발역에서 직선거리로 가장 먼 사람의 거리가 짧은 순으로 추천합니다. 실제 소요 시간과는 다릅니다.</p>
+      <div id="originList"></div><datalist id="rail"></datalist>
+      <p id="originError" role="alert"></p>
+      <div class="line"><button type="button" id="clearMid">추천 해제</button><button class="go">추천 보기</button></div>
+    </form></dialog>
     <div class="result">
       <div><h2 id="count" aria-live="polite">불러오는 중</h2><span id="catalog" role="status"></span></div>
       <select id="sort" aria-label="정렬">

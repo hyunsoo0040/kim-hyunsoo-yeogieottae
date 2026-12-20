@@ -1,3 +1,21 @@
+import {meetingTools,split,inBand} from "./tools.mjs";
+const people=document.querySelector("#people");
+for(let n=1;n<=100;n++)people.add(new Option(n+"명",n,false,n===5));
+const purpose=document.querySelector("#purpose");
+const sheet=document.querySelector("#stayFilters");
+const viewStay=item=>({
+  id:item.no,name:item.name,point:item.mapPlace?[item.mapPlace.lat,item.mapPlace.lon]:null,
+  distance:item.stationDistanceLabel, cost:priceLabel(item),
+  split:getPrices(item.no).length?split(minPrice(item.no),people.value):"",
+  tags:[...item.categories,...item.points].join(" · "),status:"숙소 문의",
+  url:location.origin+location.pathname+"?stay="+item.no
+});
+function priceLabel(item){
+ const best=getPrices(item.no).sort((a,b)=>a.price-b.price)[0];
+ if(!best)return "요금 확인 필요";
+ return formatWon(Number(best.price))+"부터 · "+(best.customIndex>=0?"직접 입력":(best.checkedAt||"확인일 미상")+" 참고가");
+}
+const meeting=meetingTools("pension",()=>state.items.map(viewStay),id=>state.favorites.has(id),openDetail);
 const DISTANCE_BANDS = ["1km 이내", "1.5km 이내", "2km 이내", "2km 이상", "거리 확인 필요"];
 
 const state = {
@@ -61,6 +79,13 @@ async function loadStays() {
     return;
   }
   bindEvents();
+  people.onchange=purpose.onchange=()=>render();
+  document.querySelector("#mapView").onclick=()=>meeting.mapView(filteredItems().map(viewStay));
+  document.querySelector("#openFilters").onclick=()=>sheet.showModal();
+  document.querySelector("#doneFilters").onclick=()=>sheet.close();
+  meeting.init();
+  const target=new URLSearchParams(location.search).get("stay");
+  if(state.items.some(i=>i.no===target))openDetail(target);
   state.query = el.searchInput.value.trim().toLowerCase();
   state.sort = el.sortSelect.value;
   renderFilters();
@@ -100,6 +125,11 @@ function bindEvents() {
     state.favoritesOnly = false;
     state.query = "";
     el.searchInput.value = "";
+    people.value="5";purpose.value="";
+    state.sort=el.sortSelect.value="recommended";
+    state.matchMode="all";
+    el.matchAll.classList.add("active");
+    el.matchAny.classList.remove("active");
     renderFilters();
     render();
   });
@@ -135,7 +165,7 @@ function renderFilters() {
   const categories = unique(state.items.flatMap((item) => item.categories));
   const points = unique(state.items.flatMap((item) => item.points))
     .sort((a, b) => scorePoint(b) - scorePoint(a) || a.localeCompare(b, "ko"));
-  const distances = DISTANCE_BANDS.filter((band) => state.items.some((item) => item.stationDistanceBand === band));
+  const distances = DISTANCE_BANDS.filter(band => state.items.some(item=>inBand(item.stationDistanceKm,band)));
 
   el.categoryCount.textContent = `${categories.length}개`;
   el.pointCount.textContent = `${points.length}개`;
@@ -149,6 +179,7 @@ function renderFilters() {
       const group = button.dataset.filter;
       const value = button.dataset.value;
       const target = filterSet(group);
+      if(group==="distance"&&!target.has(value))target.clear();
       target.has(value) ? target.delete(value) : target.add(value);
       renderFilters();
       render();
@@ -171,6 +202,9 @@ function chip(value, group) {
 
 function render() {
   const items = filteredItems();
+  const n=state.selectedCategories.size+state.selectedPoints.size;
+  document.querySelector("#openFilters").textContent="상세 필터"+(n?" "+n:"");
+  document.querySelector("#doneFilters").textContent=items.length+"곳 보기";
   el.resultCount.textContent = `${items.length}개`;
   el.cards.innerHTML = items.length ? items.map(cardTemplate).join("") : emptyResults();
   el.favoriteCount.textContent = state.favorites.size;
@@ -196,7 +230,7 @@ function filteredItems() {
     const queryMatch = !state.query || haystack.includes(state.query);
     const favoriteMatch = !state.favoritesOnly || state.favorites.has(item.no);
     const categoryMatch = !selectedCategories.length || selectedCategories.every((category) => item.categories.includes(category));
-    const distanceMatch = !selectedDistances.length || selectedDistances.includes(item.stationDistanceBand);
+    const distanceMatch = !selectedDistances.length || selectedDistances.some(band=>inBand(item.stationDistanceKm,band));
     const pointMatch = !selectedPoints.length || (
       state.matchMode === "all"
         ? selectedPoints.every((point) => item.points.includes(point))
@@ -214,12 +248,16 @@ function filteredItems() {
   } else {
     items = items.sort((a, b) => b.categories.length - a.categories.length || distanceValue(a) - distanceValue(b));
   }
+  if(purpose.value){
+    const score=r=>Number([...r.points,...r.categories,r.info].join(" ").includes(purpose.value));
+    items.sort((a,b)=>score(b)-score(a));
+  }
   return items;
 }
 
 function cardTemplate(item) {
   const prices = getPrices(item.no);
-  const priceText = prices.length ? `${formatWon(Math.min(...prices.map((room) => Number(room.price))))}부터` : item.priceStatus;
+  const priceText=priceLabel(item);
   const favorite = state.favorites.has(item.no);
   const tags = [...item.categories, item.stationDistanceBand, ...item.points].slice(0, 8).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
   return `
@@ -236,7 +274,7 @@ function cardTemplate(item) {
         <p class="address">${escapeHtml(item.address || "주소 정보 없음")}</p>
         <p class="distance"><i data-lucide="train-front"></i>${escapeHtml(item.stationDistanceLabel || "대성리역 거리 확인 필요")}</p>
         <div class="tag-row">${tags}</div>
-        <p class="meta">${escapeHtml(priceText)}</p>
+        <p class="meta">${escapeHtml(priceText)}${prices.length?`<br>1인 약 ${split(minPrice(item.no),people.value)} · ${people.value}명 단순 분할`:""}</p>
         <div class="card-actions">
           <button class="small-link primary" type="button" data-select="${escapeAttr(item.no)}">
             <i data-lucide="panel-top-open"></i>
@@ -283,7 +321,7 @@ function renderDetail() {
   const priceRows = prices.length
     ? prices.map((room) => `
         <div class="price-row">
-          <strong>${escapeHtml(room.room)}${room.source ? `<small> · ${escapeHtml(room.source)}</small>` : ""}</strong>
+          <strong>${escapeHtml(room.room)}<small> · ${room.customIndex>=0?"직접 입력":escapeHtml(room.checkedAt||"확인일 미상")+" 참고가"}</small></strong>
           <span>${formatWon(Number(room.price))}</span>
           ${room.customIndex >= 0 ? `<button class="ghost-button" type="button" data-remove-price="${room.customIndex}" title="가격 삭제"><i data-lucide="trash-2"></i></button>` : ""}
         </div>
@@ -315,7 +353,7 @@ function renderDetail() {
       <div class="tag-row">${[...item.categories, ...item.points].map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}</div>
 
       <div class="detail-block">
-        <h3>가격</h3>
+        <h3>객실 참고가</h3><p class="notice">예약 확정가가 아닙니다. 정원과 추가 요금은 숙소에 확인하세요.</p>
         <div class="price-box">${priceRows}</div>
         <form class="price-form" id="priceForm">
           <input id="roomName" placeholder="객실명" autocomplete="off">
@@ -396,7 +434,7 @@ function minPrice(id) {
 }
 
 function distanceValue(item) {
-  return Number.isFinite(Number(item.stationDistanceKm)) ? Number(item.stationDistanceKm) : Number.MAX_SAFE_INTEGER;
+  return Number.isFinite(item.stationDistanceKm) ? Number(item.stationDistanceKm) : Number.MAX_SAFE_INTEGER;
 }
 
 function savePrices() {

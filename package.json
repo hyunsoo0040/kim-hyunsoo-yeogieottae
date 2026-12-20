@@ -1,0 +1,1 @@
+{"name":"yeogieottae","private":true,"scripts":{"build":"node build.mjs","test":"node --test"},"dependencies":{"@netlify/blobs":"11.1.15","leaflet":"1.9.4","leaflet.markercluster":"1.5.3"}}

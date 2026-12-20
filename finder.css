@@ -95,3 +95,11 @@ form{margin-top:24px}
 .searchbar input{grid-column:1/-1}
 .row select{margin:8px 0 0;width:100%}
 }
+
+.home header{max-width:1180px;height:74px}
+.home .brand{color:#192e29}
+.home .brand svg{background:#07684f;color:white;border-radius:11px;padding:6px;width:34px;height:34px}
+.home .cover{display:grid;grid-template-rows:1fr 1fr;padding:0;gap:4px;background:white;align-items:stretch}
+.cover span{background:linear-gradient(transparent 45%,#061e1ca8),url(assets/stay-12.webp) center/cover;display:flex;align-items:end;padding:24px}
+.cover span+span{background-image:linear-gradient(transparent 45%,#061e1ca8),url(assets/healing.jpg)}
+@media(max-width:700px){.home .cover{grid-template-columns:1fr 1fr;grid-template-rows:auto}.cover span{padding:12px}.home header{height:62px}}

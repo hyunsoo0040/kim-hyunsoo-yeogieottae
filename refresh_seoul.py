@@ -39,8 +39,10 @@ def save(rows, coords):
     stations = [(s["station"].removesuffix("역")+"역", float(s["lat"]), float(s["lng"]))
                 for s in csv.DictReader(io.StringIO(coords)) if s["last"] >= "20260601"]
     output = []
+    points = {}
     for key, row in rows.items():
         lat, lng = float(row["latitude"]), float(row["longitude"])
+        points[key] = [round(lat, 6), round(lng, 6)]
         scale = math.cos(math.radians(lat))
         meters, station = min((math.hypot(y-lat, (x-lng)*scale)*111195, name)
                               for name, y, x in stations)
@@ -54,6 +56,14 @@ def save(rows, coords):
                            hourly=row["minPriceTimeType"], package=row["minPricePackageType"]))
     if len({s["district"] for s in output}) != 25:
         raise ValueError("District coverage incomplete")
+    geo = Path("geo.json")
+    previous = json.loads(geo.read_text(encoding="utf8"))["points"]
+    for venue in json.loads(Path("naver.json").read_text(encoding="utf8")):
+        key = venue.get("source", "n" + venue["place"])
+        if key in previous:
+            points[key] = previous[key]
+    geo.write_text(json.dumps(dict(points=points, stations={k:[y,x] for k,y,x in stations}),
+                              ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
     Path("seoul.json").write_text(json.dumps(dict(date=today, listings=output),
                                   ensure_ascii=False, separators=(",", ":")), encoding="utf8")

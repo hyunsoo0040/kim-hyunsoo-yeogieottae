@@ -255,48 +255,48 @@
         "homepage":  "http://madeyou.net",
         "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=hione",
         "naver":  "https://search.naver.com/search.naver?query=%EB%A9%94%EC%9D%B4%EB%93%9C%EC%9C%A0%ED%8E%9C%EC%85%98%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
-        "priceStatus":  "실시간예약 요금 반영",
+        "priceStatus":  "이전 확인 가격",
         "rooms":  [
                       {
                           "room":  "101호",
                           "price":  500000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "201호",
                           "price":  350000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "202호",
                           "price":  200000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "301호",
                           "price":  180000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "302호",
                           "price":  200000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "303호",
                           "price":  200000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "305호",
                           "price":  350000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       }
                   ],
@@ -584,36 +584,36 @@
         "homepage":  "http://sanduelpension.com/contents/main.html",
         "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=sandeul",
         "naver":  "https://search.naver.com/search.naver?query=%EC%82%B0%EA%B3%BC%EB%93%A4%EC%97%90%EC%BA%A0%ED%94%84%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
-        "priceStatus":  "실시간예약 요금 반영",
+        "priceStatus":  "이전 확인 가격",
         "rooms":  [
                       {
                           "room":  "다래",
                           "price":  160000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "머루",
                           "price":  400000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "반디",
                           "price":  400000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "잔디",
                           "price":  350000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "초롱",
                           "price":  160000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       }
                   ],
@@ -932,42 +932,42 @@
         "homepage":  "http://momo268.com",
         "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=momo268",
         "naver":  "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%AA%A8268%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
-        "priceStatus":  "실시간예약 요금 반영",
+        "priceStatus":  "이전 확인 가격",
         "rooms":  [
                       {
                           "room":  "데이",
                           "price":  300000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "디디",
                           "price":  700000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "마린",
                           "price":  140000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "보보",
                           "price":  500000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "셀린",
                           "price":  200000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "오호",
                           "price":  200000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       }
                   ],
@@ -1064,30 +1064,30 @@
         "homepage":  "http://heavenvalley.net",
         "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=heavenv",
         "naver":  "https://search.naver.com/search.naver?query=%ED%97%A4%EB%B8%90%EB%B0%B8%EB%A6%AC%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
-        "priceStatus":  "실시간예약 요금 반영",
+        "priceStatus":  "이전 확인 가격",
         "rooms":  [
                       {
                           "room":  "드림",
                           "price":  280000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "스테이",
                           "price":  180000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "헤븐",
                           "price":  380000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "힐링",
                           "price":  320000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       }
                   ],
@@ -1421,30 +1421,30 @@
         "homepage":  "http://ieumjae.net",
         "reservation":  "http://rsvt.co.kr/rsvt_web_jw/index.html?p_id=ieumjae\u0026r_id=\u0026year=\u0026month=\u0026useStartDate=\u0026adt=\u0026lang=",
         "naver":  "https://search.naver.com/search.naver?query=%EB%8C%80%EC%84%B1%EB%A6%AC%20%EC%9D%B4%EC%9D%8C%EC%9E%AC%20%EA%B0%9D%EC%8B%A4%20%EA%B0%80%EA%B2%A9",
-        "priceStatus":  "실시간예약 요금 반영",
+        "priceStatus":  "이전 확인 가격",
         "rooms":  [
                       {
                           "room":  "노을",
                           "price":  650000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "달빛",
                           "price":  350000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "물결",
                           "price":  750000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       },
                       {
                           "room":  "숲결",
                           "price":  400000,
-                          "source":  "실시간예약 공개요금",
+                          "source":  "예약 페이지 수집가",
                           "checkedAt":  "2026-06-03"
                       }
                   ],

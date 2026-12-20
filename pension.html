@@ -7,61 +7,40 @@
     <title>김현수의 여기어때</title>
     <link rel="stylesheet" href="./styles.css">
     <script src="./assets/lucide.min.js" defer></script>
-    <script src="./app.js" defer></script>
-  </head>
+    <script src="./app.js" type="module"></script>
+    <link rel="stylesheet" href="./leaflet.css">
+  <link rel="stylesheet" href="./MarkerCluster.css">
+  <link rel="stylesheet" href="./meeting.css">
+  <script defer src="./leaflet.js"></script>
+  <script defer src="./leaflet.markercluster.js"></script>
+</head>
   <body>
-    <header class="topbar">
-      <div class="brand" aria-label="김현수의 여기어때">
-        <div class="logo-lockup">
-          <div class="logo-mark">
-            <span class="logo-pin"><i data-lucide="map-pin-house"></i></span>
-            <span class="logo-route"></span>
-          </div>
-          <div class="logo-copy">
-            <div class="logo-kicker">DAESEONG-RI STAY FINDER</div>
-            <h1><span>김현수의</span> 여기어때</h1>
-          </div>
-        </div>
-        <div class="brand-badge">
-          <i data-lucide="train-front"></i>
-          <span>역거리 · point · 가격 비교</span>
-        </div>
-      </div>
-      <div class="top-actions"><a class="top-button" href="./">장소 선택</a>
-        <button id="favoriteViewButton" class="top-button" type="button">
-          <i data-lucide="heart"></i>
-          찜한 숙소
-          <span id="favoriteCount">0</span>
-        </button>
-        <a class="icon-link" href="http://www.campmaeul.com/" target="_blank" rel="noreferrer" title="원본 사이트">
-          <i data-lucide="external-link"></i>
-        </a>
-      </div>
-    </header>
-
-    <main class="layout">
-      <aside class="filters">
-        <div class="filter-head">
-          <h2>조건</h2>
-          <button id="resetFilters" class="ghost-button" type="button">
-            <i data-lucide="rotate-ccw"></i>
-            초기화
-          </button>
-        </div>
-
-        <label class="search-box">
+    <header class="stayNav"><nav><a class="stayLogo" href="./"><i data-lucide="map-pin-house"></i>김현수의 여기어때</a>
+    <a href="./party.html">서울 파티룸</a>
+    <button id="favoriteViewButton" class="top-button"><i data-lucide="heart"></i>찜 <span id="favoriteCount">0</span></button></nav></header>
+    <main class="layout stays">
+      <div class="stayTitle"><div><small>경기 가평 · 대성리역</small><h1>대성리 펜션</h1></div>
+      <label class="search-box">
           <i data-lucide="search"></i>
           <input id="searchInput" type="search" placeholder="숙소명, 주소, 특징 검색">
-        </label>
-
-        <section>
+        </label></div>
+      <div class="stayBar">
+      <label>나눌 인원 <select id="people" aria-label="나눌 인원"></select></label>
+      <label>추천 <select id="purpose"><option value="">전체</option><option>엠티</option><option>워크샵</option><option>가족</option><option>수영장</option></select></label>
+      <button id="openFilters">상세 필터</button>
+      <button id="resetFilters" class="ghost-button"><i data-lucide="rotate-ccw"></i>초기화</button>
+      </div>
+      <section>
           <div class="section-title">
-            <span>대성리역 거리</span>
+            <span>대성리역 차량 거리</span>
             <small id="distanceCount"></small>
           </div>
           <div id="distanceFilters" class="chip-grid"></div>
-        </section>
-
+        </section><div class="meetTools">
+    <button id="mapView"><i data-lucide="map"></i>지도</button>
+    <button id="compare"><i data-lucide="columns-2"></i>찜 비교 · 투표</button></div>
+      <dialog id="stayFilters" class="filters">
+        <div class="filter-head"><h2>상세 필터</h2><button class="ghost-button" id="doneFilters">결과 보기</button></div>
         <section>
           <div class="section-title">
             <span>분류</span>
@@ -72,16 +51,16 @@
 
         <section>
           <div class="section-title">
-            <span>Point</span>
+            <span>특징</span>
             <small id="pointCount"></small>
           </div>
-          <div class="segmented" role="group" aria-label="point match mode">
+          <div class="segmented" role="group" aria-label="특징 일치 방식">
             <button id="matchAll" class="active" type="button">모두 포함</button>
             <button id="matchAny" type="button">하나라도 포함</button>
           </div>
           <div id="pointFilters" class="chip-grid point-list"></div>
         </section>
-      </aside>
+      </dialog>
 
       <section class="results">
         <div class="summary-row">
@@ -93,7 +72,7 @@
             <option value="recommended">추천순</option>
             <option value="distance">대성리역 가까운순</option>
             <option value="name">이름순</option>
-            <option value="price">가격 입력순</option>
+            <option value="price">참고가 낮은 순</option>
           </select>
         </div>
         <div id="cards" class="cards"></div>
