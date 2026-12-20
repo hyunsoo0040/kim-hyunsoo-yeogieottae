@@ -4,39 +4,72 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>서울 파티룸 | 김현수의 여기어때</title>
-  <link rel="stylesheet" href="./finder.css">
+  <link rel="stylesheet" href="./party.css">
   <script defer src="./assets/lucide.min.js"></script>
   <script type="module" src="./party.mjs"></script>
 </head>
 <body>
-<header><a class="brand" href="./"><i data-lucide="map-pin-house"></i> 김현수의 여기어때</a><a href="./">← 장소 선택</a></header>
-<main>
-  <small>서울 전역 · 25개 구</small>
-  <h1>서울 파티룸</h1>
-  <div class="searchbar">
-    <input type="search" id="query" placeholder="장소명, 동네, 역, 태그 검색" aria-label="장소 검색">
-    <select id="district" aria-label="지역"><option value="">서울 전체</option></select>
-    <button id="reset">조건 초기화</button>
-  </div>
-  <div class="filters">
-    <label>이용 날짜<input id="date" type="date" required></label>
-    <label>시간대<select id="period"><option value="day">낮</option><option value="night">저녁</option><option value="full">장시간</option></select></label>
-    <label>인원<select id="guests"></select></label>
-    <label>가까운 역<select id="station"><option value="">모든 역</option></select></label>
-    <label>역 거리<select id="walk"><option value="">전체</option><option value="300">직선 300m 이내</option><option value="500">직선 500m 이내</option><option value="1000">직선 1km 이내</option><option value="3">도보 3분 이내</option><option value="5">도보 5분 이내</option></select></label>
-    <button class="primary" id="refresh"><i data-lucide="refresh-cw"></i> 다시 조회</button>
-  </div>
-  <p class="hint">역 거리는 역 대표 좌표 기준 직선거리입니다. 도보 필터는 소요 시간이 확인된 곳에만 적용됩니다.<br>
-    예약 연동 공간은 선택 날짜의 예상 총액을, 그 외 후보는 등록된 최저가를 표시합니다.</p>
-  <div class="row"><strong id="count"></strong><label><input id="linked" type="checkbox"> 예약 연동만</label><label><input id="available" type="checkbox"> 예약 가능만</label>
-    <select id="sort" aria-label="정렬"><option value="walk">역에서 가까운 순</option><option value="price">예상 총액 낮은 순</option><option value="hourly">시간당 최저가순</option><option value="package">패키지 최저가순</option></select>
-  </div>
-  <div role="status" id="status"></div>
-  <div id="catalog" role="status"></div>
-  <div id="cards"></div>
-  <button id="more" hidden>더 보기</button>
-  <footer>한국 시간 기준 · 오늘부터 60일 이내 조회<br>
-    플레이앤은 공식 예약창의 할인 반영 예상가이며, 환급형 보증금 20만원과 선택 바비큐 1인 1만원은 별도입니다.
-    공간잇은 공개 일정과 일반 시간제 요금표를 기준으로 계산합니다. 기준 인원 미만도 기본요금이 적용되며 실제 최소 예약 인원은 업체 기준을 따릅니다.
-    공휴일 요금, 패키지, 회원 혜택과 예약 변동에 따라 최종 결제 금액과 가능 여부가 달라질 수 있습니다.</footer>
-</main></body></html>
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="./"><i data-lucide="map-pin-house"></i>김현수의 여기어때</a>
+      <a href="./pension.html" class="pension">대성리 펜션</a>
+      <button id="faves" aria-pressed="false"><i data-lucide="heart"></i>찜 <b id="favCount">0</b></button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div><div class="eyebrow"><span></span> 서울 전역 · 25개 구</div>
+      <h1>서울 파티룸</h1></div>
+      <label class="search"><i data-lucide="search"></i><input type="search" id="query" placeholder="동네, 역, 파티룸 이름 검색" aria-label="장소 검색"></label>
+    </section>
+    <section class="controls" aria-label="검색 조건">
+      <label><span><i data-lucide="map-pin"></i>지역</span>
+        <select id="district"><option value="">서울 전체</option></select></label>
+      <label><span><i data-lucide="train-front"></i>가까운 역</span>
+        <select id="station"><option value="">모든 역</option></select></label>
+      <label><span><i data-lucide="calendar-days"></i>이용 날짜</span><input id="date" type="date" required></label>
+      <label><span><i data-lucide="clock-3"></i>시간대</span>
+        <select id="period"><option value="day">낮</option><option value="night">저녁</option><option value="full">장시간</option></select></label>
+      <label><span><i data-lucide="users"></i>인원</span><select id="guests"></select></label>
+      <button id="settings"><i data-lucide="sliders-horizontal"></i>상세 필터 <b id="filterCount"></b></button>
+    </section>
+    <div class="tools">
+      <label class="chip"><input id="bookable" type="checkbox"><b class="n">N</b> 예약 링크만</label>
+      <label class="chip"><input id="available" type="checkbox"><i data-lucide="calendar-check"></i>선택일 예약 가능</label>
+      <label class="chip"><input id="capacity" type="checkbox"><i data-lucide="users"></i>인원 충족</label>
+      <button id="reset"><i data-lucide="rotate-ccw"></i>초기화</button>
+    </div>
+    <div class="result">
+      <div><h2 id="count" aria-live="polite">불러오는 중</h2><span id="catalog" role="status"></span></div>
+      <select id="sort" aria-label="정렬">
+        <option value="naver">네이버 예약 우선</option><option value="walk">역에서 가까운 순</option>
+        <option value="price">예상 총액 낮은 순</option><option value="hourly">시간당 최저가순</option><option value="package">패키지 최저가순</option>
+      </select>
+    </div>
+    <div id="active"></div>
+    <div class="notice">
+      <span id="status" role="status"></span><button id="refresh"><i data-lucide="refresh-cw"></i>다시 조회</button>
+    </div>
+    <div id="cards"></div>
+    <button id="more" hidden>더 보기</button>
+    <details id="about">
+      <summary>장소 정보와 요금 기준</summary>
+      <p>네이버 검색 결과에서 장소명과 주소를 확인하고, 예약 링크가 있는 경우에만 네이버 예약 버튼을 제공합니다. 네이버 등록 정보는 2026년 12월 20일 기준이며 업체나 링크가 변경될 수 있습니다. 미확인 후보는 기존 검색명으로 네이버 지도에서 찾을 수 있습니다.</p>
+      <p>기존 후보의 인원, 태그, 참고 최저가와 일부 사진은 스페이스클라우드 자료입니다. 참고가는 선택 날짜의 결제 금액과 다를 수 있습니다. 역 거리는 대표 좌표 기준 직선거리이며 실제 도보 거리는 다릅니다.</p>
+      <p>플레이앤은 공식 예약창의 할인 반영 예상가이며 환급형 보증금 20만원과 선택 바비큐 1인 1만원은 별도입니다. 공간잇은 공개 일정과 일반 시간제 요금표 기준입니다. 최종 요금과 빈 시간은 예약 경로, 공휴일, 회원 혜택에 따라 달라질 수 있습니다.</p>
+    </details>
+  </main>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <form id="options">
+      <div class="line"><h2 id="panelTitle">상세 필터</h2><button id="close" type="button" aria-label="닫기"><i data-lucide="x"></i></button></div>
+      <label>역에서 거리<select id="walk"><option value="">거리 제한 없음</option><option value="300">직선 300m 이내</option><option value="500">직선 500m 이내</option><option value="1000">직선 1km 이내</option><option value="3">도보 3분 이내</option><option value="5">도보 5분 이내</option></select></label>
+      <label>참고 요금 상한<select id="budget"><option value="">제한 없음</option><option value="10000">시간당 1만원 이하</option><option value="20000">시간당 2만원 이하</option><option value="30000">시간당 3만원 이하</option><option value="50000">시간당 5만원 이하</option></select></label>
+      <fieldset><legend>시설과 용도</legend><div id="features"></div></fieldset>
+      <label class="switch"><input type="checkbox" id="linked">날짜별 요금 연동 공간만</label>
+      <label class="switch"><input type="checkbox" id="verified">네이버 플레이스 등록명만</label>
+      <label class="switch"><input type="checkbox" id="remember">이 기기에 검색 조건 기억하기</label>
+      <p>확인된 정보가 있는 후보만 해당 필터에 포함됩니다. 검색어와 날짜는 저장하지 않습니다.</p>
+      <div class="line"><button id="clear" type="button">필터 지우기</button><button id="apply">결과 보기</button></div>
+    </form>
+  </dialog>
+</body></html>

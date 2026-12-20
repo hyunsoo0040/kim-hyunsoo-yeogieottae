@@ -17,7 +17,17 @@ const {listings} = JSON.parse(readFileSync("seoul.json","utf8"));
 assert.equal(new Set(listings.map(r=>r.district)).size,25);
 assert.equal(new Set(listings.map(r=>r.id)).size,listings.length);
 assert(listings.every(r=>/^\d+$/.test(r.id)&&r.station&&Number.isFinite(r.meters)));
-files.push("seoul.json","finder.css","party.html","party.mjs","rooms.mjs","pension.html",...rooms.map(room=>room.photo));
+const places=JSON.parse(readFileSync("naver.json","utf8"));
+assert.equal(new Set(places.map(p=>p.place)).size,places.length);
+const sources=places.filter(p=>p.source).map(p=>p.source);
+assert.equal(new Set(sources).size,sources.length);
+for(const p of places){
+  assert(/^\d+$/.test(p.place) && p.name && p.district && p.station);
+  assert(p.address && Number.isFinite(p.meters) && p.meters>=0);
+  if(p.source)assert.equal(listings.find(r=>r.id===p.source)?.district,p.district);
+  assert(!p.booking || /^https:\/\/m\.booking\.naver\.com\/booking\/\d+\/bizes\/\d+$/.test(p.booking));
+}
+files.push("naver.json","party.css","seoul.json","finder.css","party.html","party.mjs","rooms.mjs","pension.html",...rooms.map(room=>room.photo));
 mkdirSync("dist/assets", { recursive: true });
 for (const file of files) copyFileSync(file, `dist/${file}`);
 console.log(`Prepared ${stays.length} stays for deployment.`);
